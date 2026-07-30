@@ -1,0 +1,13 @@
+{
+  "name": "banklens",
+  "version": "1.0.0",
+  "description": "Premium banking analytics platform UI",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx live-server --port=5500 --no-browser"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
