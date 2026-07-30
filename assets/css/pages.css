@@ -1,0 +1,298 @@
+/* Page Specific Styles */
+
+/* SQL Explorer CSS */
+.sql-explorer-grid {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: var(--spacing-lg);
+  align-items: start;
+}
+
+.query-list-container {
+  max-height: calc(100vh - var(--navbar-height) - 100px);
+  overflow-y: auto;
+}
+
+.query-card-item {
+  padding: var(--spacing-md);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--spacing-sm);
+  cursor: pointer;
+  background-color: var(--bg-secondary);
+  transition: all var(--transition-fast);
+}
+
+.query-card-item:hover {
+  border-color: var(--primary);
+  background-color: var(--bg-tertiary);
+}
+
+.query-card-item.active {
+  border-color: var(--primary);
+  background-color: var(--primary-light);
+}
+
+.query-card-title {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: var(--spacing-xs);
+}
+
+.query-card-desc {
+  font-size: 0.775rem;
+  color: var(--text-secondary);
+}
+
+.sql-editor-container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.sql-code-editor {
+  background-color: #0F172A;
+  border-radius: var(--radius-lg);
+  border: 1px solid #1E293B;
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+
+.sql-editor-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem var(--spacing-lg);
+  background-color: #1E293B;
+  border-bottom: 1px solid #334155;
+  color: #94A3B8;
+  font-size: 0.8rem;
+  font-family: monospace;
+}
+
+.sql-editor-window {
+  padding: var(--spacing-lg);
+  font-family: 'Fira Code', 'Courier New', Courier, monospace;
+  font-size: 0.925rem;
+  line-height: 1.6;
+  color: #E2E8F0;
+  min-height: 150px;
+  overflow-y: auto;
+  white-space: pre-wrap;
+}
+
+/* SQL highlighting tokens (mock representation) */
+.sql-keyword { color: #F43F5E; font-weight: 600; }
+.sql-string { color: #10B981; }
+.sql-number { color: #F59E0B; }
+.sql-column { color: #38BDF8; }
+.sql-comment { color: #64748B; font-style: italic; }
+
+.sql-editor-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-md) var(--spacing-lg);
+  background-color: #1E293B;
+  border-top: 1px solid #334155;
+}
+
+.sql-results-card {
+  min-height: 250px;
+}
+
+/* About Page CSS */
+.about-hero {
+  background: linear-gradient(135deg, var(--primary-light), var(--info-light));
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-xxl) var(--spacing-lg);
+  margin-bottom: var(--spacing-xl);
+  border: 1px solid var(--border-color);
+  text-align: center;
+}
+
+.about-hero-title {
+  font-size: 2.25rem;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  margin-bottom: var(--spacing-sm);
+  background: linear-gradient(to right, var(--primary), var(--info));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.about-hero-desc {
+  max-width: 600px;
+  margin: 0 auto;
+  font-size: 1.1rem;
+}
+
+.architecture-diagram {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-xl);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl);
+  margin-top: var(--spacing-xl);
+}
+
+.arch-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-lg);
+  position: relative;
+}
+
+.arch-node {
+  flex: 1;
+  padding: var(--spacing-md);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  text-align: center;
+  font-size: 0.875rem;
+  font-weight: 500;
+  background-color: var(--bg-tertiary);
+  transition: all var(--transition-fast);
+}
+
+.arch-node.active-layer {
+  background-color: var(--primary-light);
+  border-color: var(--primary);
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.arch-node.pending-layer {
+  border-style: dashed;
+  color: var(--text-muted);
+}
+
+.arch-connector {
+  position: absolute;
+  top: 50%;
+  left: 33%;
+  right: 33%;
+  height: 2px;
+  background-color: var(--border-color);
+  z-index: 1;
+}
+
+.arch-arrow {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  font-size: 1.2rem;
+}
+
+/* Landings/Splash Page CSS */
+.landing-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: var(--spacing-xl);
+  background: radial-gradient(circle at top right, var(--primary-light), var(--bg-primary) 50%);
+  text-align: center;
+}
+
+.landing-content {
+  max-width: 650px;
+  animation: slideUp 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.landing-logo {
+  width: 64px;
+  height: 64px;
+  background: linear-gradient(135deg, var(--primary), var(--info));
+  border-radius: var(--radius-xl);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 800;
+  font-size: 2.2rem;
+  margin: 0 auto var(--spacing-lg) auto;
+  box-shadow: var(--shadow-lg);
+}
+
+.landing-title {
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  margin-bottom: var(--spacing-md);
+  line-height: 1.1;
+  color: var(--text-primary);
+}
+
+.landing-subtitle {
+  font-size: 1.25rem;
+  color: var(--text-secondary);
+  margin-bottom: var(--spacing-xl);
+  line-height: 1.6;
+}
+
+.landing-features {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-xxl);
+  text-align: left;
+}
+
+.landing-feat-card {
+  padding: var(--spacing-md);
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.landing-feat-icon {
+  font-size: 1.25rem;
+  color: var(--primary);
+  margin-bottom: var(--spacing-sm);
+}
+
+.landing-feat-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: var(--spacing-xs);
+  color: var(--text-primary);
+}
+
+.landing-feat-desc {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+
+/* Churn Breakdown Layout */
+.churn-page-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--spacing-lg);
+}
+
+.churn-observation-box {
+  background-color: var(--bg-tertiary);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-md);
+  margin-top: var(--spacing-md);
+  border-left: 3px solid var(--info);
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+/* Demographics Grids */
+.demographics-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: var(--spacing-lg);
+}
