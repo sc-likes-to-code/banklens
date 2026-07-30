@@ -1,0 +1,18 @@
+[
+  {
+    "id": "opp-01",
+    "title": "VIP Tier Wealth Management Advisory",
+    "category": "Upsell opportunities",
+    "description": "Target depositors with credit scores above 750 holding less than 2 products with premium asset advisor plans.",
+    "potential_value": "High Asset Retention",
+    "supporting_metric": "1,420 customers qualify in the VIP credit tier with average balances exceeding $80,000."
+  },
+  {
+    "id": "opp-02",
+    "title": "French Mid-Score Rewards Card Rollout",
+    "category": "Cross-sell candidates",
+    "description": "Cross-sell customized rewards credit cards to French customers aged 30-45 who hold single checking products.",
+    "potential_value": "Increased Product Density",
+    "supporting_metric": "French cohort maintains steady transactions with low baseline churn (16.1%)."
+  }
+]

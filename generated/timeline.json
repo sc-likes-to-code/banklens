@@ -1,0 +1,26 @@
+[
+  {
+    "time": "Just now",
+    "title": "Database Ingestion Complete",
+    "desc": "Ingested 10,000 customer records from bank_churn.csv into SQLite successfully.",
+    "type": "success"
+  },
+  {
+    "time": "10 mins ago",
+    "title": "Regional Churn Alert: Germany",
+    "desc": "Germany exhibits highest attrition rate at 32.44%. Threshold alert flagged.",
+    "type": "danger"
+  },
+  {
+    "time": "1 hr ago",
+    "title": "High Risk Credit Segment Audited",
+    "desc": "Customers with Credit Score < 500 exhibit a churn rate of 23.7% (150 churned).",
+    "type": "warning"
+  },
+  {
+    "time": "4 hrs ago",
+    "title": "Product Churn Anomaly: 4 Products",
+    "desc": "Multi-product users with 4 products exhibit a critical churn rate of 100.0%.",
+    "type": "danger"
+  }
+]

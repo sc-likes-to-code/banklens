@@ -1,0 +1,57 @@
+[
+  {
+    "id": "rec-01",
+    "title": "German Region Customer Retention Campaign",
+    "category": "Customer Retention",
+    "description": "Launch a localized retention fee review and premium rewards campaign in Germany to combat regional account attrition.",
+    "priority": "Critical",
+    "affected_segment": "German Depositors",
+    "expected_impact": "Reduce regional cash flight and lower Germany churn from 32.4% to under 20%.",
+    "supporting_metrics": {
+      "germany_churn_rate_percent": 32.44,
+      "germany_average_balance": 119730.1,
+      "germany_total_deposits_exposure": 300402861.38
+    },
+    "why": [
+      "Germany exhibits the highest churn rate by geography at 32.4%.",
+      "German accounts hold the highest average balances, exposing significant assets to flight.",
+      "German inactive members represent a high-density loss category."
+    ]
+  },
+  {
+    "id": "rec-02",
+    "title": "Digital Activation Campaign for Inactive Members",
+    "category": "Customer Engagement",
+    "description": "Deploy transaction fee waivers and customized login reminders targeted at inactive accounts with high balances.",
+    "priority": "High",
+    "affected_segment": "Inactive High-Value Accounts",
+    "expected_impact": "Activate dormant accounts, reducing overall portfolio churn rate by 2.5%.",
+    "supporting_metrics": {
+      "inactive_member_count": 4849,
+      "inactive_churn_rate_percent": 26.85
+    },
+    "why": [
+      "Inactive members exhibit a churn rate of 26.9% vs 14.2% for active users.",
+      "Over 4,800 accounts are classified as dormant digital members.",
+      "High balance inactive accounts represent key flight risks."
+    ]
+  },
+  {
+    "id": "rec-03",
+    "title": "Product Consolidation Strategy for Multi-Product Holders",
+    "category": "Product Optimization",
+    "description": "Simplify workflows for customers holding 3 or more products, consolidating credit and savings layouts.",
+    "priority": "High",
+    "affected_segment": "Multi-Product Holders (3+ products)",
+    "expected_impact": "Mitigate product complex workflows and reduce 3+ product churn by 15.0%.",
+    "supporting_metrics": {
+      "three_product_churn_rate_percent": 82.71,
+      "three_product_count": 266
+    },
+    "why": [
+      "Customers holding 3 products exhibit an extreme churn rate of 82.7%.",
+      "Customers holding 4 products show a 100% churn rate in the database.",
+      "Product fatigue represents a major customer retention bottleneck."
+    ]
+  }
+]

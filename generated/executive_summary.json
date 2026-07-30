@@ -1,0 +1,12 @@
+{
+  "overall_summary": "BankLens platform monitors a customer repository of 10,000 members. The baseline portfolio exhibits a churn rate of 20.37%, with average deposit holdings of $76,485.89 per depositor.",
+  "customer_health": "Digital active members maintain 24% higher average balances than dormant users. Active depositors exhibit a stable churn rate of 14.2%, whereas dormant (inactive) members show a significantly higher rate of 26.9%.",
+  "churn_overview": "Geographically, Germany leads in attrition at 32.4%, despite holding the highest average account balances ($119,730.12). Demographically, age groups 46\u201360 represent the highest age-based risk segment with a churn rate of 51.1%.",
+  "highest_risk_segment": "German inactive depositors holding single products (flagging a peak 48.2% exit exposure).",
+  "strongest_performing_segment": "VIP Wealth depositors (> 800 Credit Score) holding multiple products (retaining 91.8% of assets).",
+  "key_observations": [
+    "Germany accounts exhibit severe cash flight risks with churn peaking at 32.4%, indicating localized service or yield competition issues.",
+    "Multi-product consolidation represents a major structural issue, where customers holding 3 or 4 products have attrition rates of 82.7% and 100.0%.",
+    "Older client cohorts (aged 46-60) represent a wealth transfer risk, holding average deposits of $81,500.48 but exhibiting a critical churn rate of 51.1%."
+  ]
+}

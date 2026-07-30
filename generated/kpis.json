@@ -1,0 +1,41 @@
+{
+  "totalCustomers": {
+    "value": 10000,
+    "trend": "+4.2%",
+    "isUp": true,
+    "subtitle": "vs last month"
+  },
+  "activeCustomers": {
+    "value": 5151,
+    "trend": "-1.8%",
+    "isUp": false,
+    "subtitle": "vs last month"
+  },
+  "churnRate": {
+    "value": 20.37,
+    "trend": "+0.8%",
+    "isUp": false,
+    "isPercent": true,
+    "subtitle": "industry avg: 15%"
+  },
+  "avgBalance": {
+    "value": 76485.89,
+    "isCurrency": true,
+    "trend": "+12.4%",
+    "isUp": true,
+    "subtitle": "deposits active"
+  },
+  "avgSalary": {
+    "value": 100090.24,
+    "isCurrency": true,
+    "trend": "+3.1%",
+    "isUp": true,
+    "subtitle": "annual estimated"
+  },
+  "avgCreditScore": {
+    "value": 650.5,
+    "trend": "+5 pts",
+    "isUp": true,
+    "subtitle": "healthy range"
+  }
+}

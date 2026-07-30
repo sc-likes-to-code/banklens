@@ -1,0 +1,29 @@
+[
+  {
+    "rank": 1,
+    "action": "Initiate German fee review and retention campaigns.",
+    "business_impact": "High (Protects $300M deposits base)",
+    "urgency": "Critical (32.4% regional churn rate)",
+    "affected_customers": 2509,
+    "reason": "German branch represents the highest cash flight exposure in the platform.",
+    "expected_outcome": "Stabilize German branch attrition within 90 days."
+  },
+  {
+    "rank": 2,
+    "action": "Deploy email activation triggers for inactive VIP depositors.",
+    "business_impact": "High (Retains high-value accounts)",
+    "urgency": "High (26.8% dormant churn rate)",
+    "affected_customers": 412,
+    "reason": "412 inactive accounts hold balances exceeding $120,000.",
+    "expected_outcome": "Activate at least 15% of dormant accounts."
+  },
+  {
+    "rank": 3,
+    "action": "Offer simplified layouts to 3+ products holders.",
+    "business_impact": "Medium (Improves user experience)",
+    "urgency": "High (82.7% product fatigue churn)",
+    "affected_customers": 326,
+    "reason": "Product complexity drives extreme exit behavior in multi-product categories.",
+    "expected_outcome": "Reduce multi-product attrition rate by 10%."
+  }
+]

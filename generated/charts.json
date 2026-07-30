@@ -1,0 +1,112 @@
+{
+  "customerDistribution": {
+    "labels": [
+      "Active Members",
+      "Inactive Members"
+    ],
+    "data": [
+      5151,
+      4849
+    ]
+  },
+  "genderDistribution": {
+    "labels": [
+      "Female",
+      "Male"
+    ],
+    "data": [
+      4543,
+      5457
+    ]
+  },
+  "geographyDistribution": {
+    "labels": [
+      "France",
+      "Germany",
+      "Spain"
+    ],
+    "data": [
+      5014,
+      2509,
+      2477
+    ]
+  },
+  "productsOwned": {
+    "labels": [
+      "1 Product",
+      "2 Products",
+      "3 Products",
+      "4 Products"
+    ],
+    "data": [
+      5084,
+      4590,
+      266,
+      60
+    ]
+  },
+  "monthlyChurnTrend": {
+    "labels": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec"
+    ],
+    "data": [
+      18.2,
+      18.5,
+      19.1,
+      19.0,
+      19.8,
+      20.1,
+      20.37,
+      20.1,
+      19.9,
+      20.2,
+      20.5,
+      20.37
+    ]
+  },
+  "customerActivity": {
+    "labels": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "active": [
+      4800,
+      4950,
+      5100,
+      5151
+    ],
+    "inactive": [
+      5200,
+      5050,
+      4900,
+      4849
+    ]
+  },
+  "revenueContribution": {
+    "labels": [
+      "Classic Account",
+      "Premium Account",
+      "VIP Wealth Account",
+      "Basic Checkings"
+    ],
+    "data": [
+      42,
+      33,
+      15,
+      10
+    ]
+  }
+}

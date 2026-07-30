@@ -1,0 +1,234 @@
+{
+  "dataset_shape": {
+    "rows": 10000,
+    "columns": 14
+  },
+  "data_types": {
+    "row_number": "int64",
+    "customer_id": "int64",
+    "surname": "object",
+    "credit_score": "int64",
+    "geography": "object",
+    "gender": "object",
+    "age": "int64",
+    "tenure": "int64",
+    "balance": "float64",
+    "num_of_products": "int64",
+    "has_cr_card": "int64",
+    "is_active_member": "int64",
+    "estimated_salary": "float64",
+    "exited": "int64"
+  },
+  "missing_values": {
+    "row_number": 0,
+    "customer_id": 0,
+    "surname": 0,
+    "credit_score": 0,
+    "geography": 0,
+    "gender": 0,
+    "age": 0,
+    "tenure": 0,
+    "balance": 0,
+    "num_of_products": 0,
+    "has_cr_card": 0,
+    "is_active_member": 0,
+    "estimated_salary": 0,
+    "exited": 0
+  },
+  "null_percentage": {
+    "row_number": 0.0,
+    "customer_id": 0.0,
+    "surname": 0.0,
+    "credit_score": 0.0,
+    "geography": 0.0,
+    "gender": 0.0,
+    "age": 0.0,
+    "tenure": 0.0,
+    "balance": 0.0,
+    "num_of_products": 0.0,
+    "has_cr_card": 0.0,
+    "is_active_member": 0.0,
+    "estimated_salary": 0.0,
+    "exited": 0.0
+  },
+  "duplicates_count": 0,
+  "numerical_summary": {
+    "row_number": {
+      "count": 10000.0,
+      "mean": 5000.5,
+      "std": 2886.8956799071675,
+      "min": 1.0,
+      "25%": 2500.75,
+      "50%": 5000.5,
+      "75%": 7500.25,
+      "max": 10000.0
+    },
+    "customer_id": {
+      "count": 10000.0,
+      "mean": 15690940.5694,
+      "std": 71936.1861227489,
+      "min": 15565701.0,
+      "25%": 15628528.25,
+      "50%": 15690738.0,
+      "75%": 15753233.75,
+      "max": 15815690.0
+    },
+    "credit_score": {
+      "count": 10000.0,
+      "mean": 650.5288,
+      "std": 96.65329873613035,
+      "min": 350.0,
+      "25%": 584.0,
+      "50%": 652.0,
+      "75%": 718.0,
+      "max": 850.0
+    },
+    "age": {
+      "count": 10000.0,
+      "mean": 38.9218,
+      "std": 10.487806451704609,
+      "min": 18.0,
+      "25%": 32.0,
+      "50%": 37.0,
+      "75%": 44.0,
+      "max": 92.0
+    },
+    "tenure": {
+      "count": 10000.0,
+      "mean": 5.0128,
+      "std": 2.8921743770496837,
+      "min": 0.0,
+      "25%": 3.0,
+      "50%": 5.0,
+      "75%": 7.0,
+      "max": 10.0
+    },
+    "balance": {
+      "count": 10000.0,
+      "mean": 76485.889288,
+      "std": 62397.405202385955,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 97198.54000000001,
+      "75%": 127644.24,
+      "max": 250898.09
+    },
+    "num_of_products": {
+      "count": 10000.0,
+      "mean": 1.5302,
+      "std": 0.5816543579989906,
+      "min": 1.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 2.0,
+      "max": 4.0
+    },
+    "has_cr_card": {
+      "count": 10000.0,
+      "mean": 0.7055,
+      "std": 0.4558404644751333,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0
+    },
+    "is_active_member": {
+      "count": 10000.0,
+      "mean": 0.5151,
+      "std": 0.49979692845891893,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0
+    },
+    "estimated_salary": {
+      "count": 10000.0,
+      "mean": 100090.239881,
+      "std": 57510.49281769816,
+      "min": 11.58,
+      "25%": 51002.11,
+      "50%": 100193.915,
+      "75%": 149388.2475,
+      "max": 199992.48
+    },
+    "exited": {
+      "count": 10000.0,
+      "mean": 0.2037,
+      "std": 0.4027685839948609,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 1.0
+    }
+  },
+  "categorical_summary": {
+    "surname": {
+      "count": 10000,
+      "unique": 2932,
+      "top": "Smith",
+      "freq": 32
+    },
+    "geography": {
+      "count": 10000,
+      "unique": 3,
+      "top": "France",
+      "freq": 5014
+    },
+    "gender": {
+      "count": 10000,
+      "unique": 2,
+      "top": "Male",
+      "freq": 5457
+    }
+  },
+  "outliers_iqr": {
+    "credit_score": {
+      "lower_bound": 383.0,
+      "upper_bound": 919.0,
+      "outliers_count": 15,
+      "outliers_percentage": 0.15
+    },
+    "age": {
+      "lower_bound": 14.0,
+      "upper_bound": 62.0,
+      "outliers_count": 359,
+      "outliers_percentage": 3.59
+    },
+    "balance": {
+      "lower_bound": -191466.36,
+      "upper_bound": 319110.6,
+      "outliers_count": 0,
+      "outliers_percentage": 0.0
+    },
+    "estimated_salary": {
+      "lower_bound": -96577.1,
+      "upper_bound": 296967.45,
+      "outliers_count": 0,
+      "outliers_percentage": 0.0
+    }
+  },
+  "value_counts": {
+    "geography": {
+      "France": 5014,
+      "Germany": 2509,
+      "Spain": 2477
+    },
+    "gender": {
+      "Male": 5457,
+      "Female": 4543
+    },
+    "products": {
+      "1": 5084,
+      "2": 4590,
+      "3": 266,
+      "4": 60
+    }
+  },
+  "metadata": {
+    "processed_at": "2026-07-30T22:48:26Z",
+    "source_file": "cleaned_bank_churn.csv"
+  }
+}

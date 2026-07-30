@@ -1,0 +1,321 @@
+{
+  "recentCustomers": [
+    {
+      "id": "BL-5701",
+      "name": "Ferri",
+      "age": 39,
+      "gender": "Female",
+      "country": "Spain",
+      "creditScore": 698,
+      "balance": 161993.89,
+      "products": 1,
+      "isActive": false,
+      "salary": 90212.38,
+      "churnRisk": "High"
+    },
+    {
+      "id": "BL-5706",
+      "name": "Akobundu",
+      "age": 35,
+      "gender": "Male",
+      "country": "Spain",
+      "creditScore": 612,
+      "balance": 0.0,
+      "products": 1,
+      "isActive": true,
+      "salary": 83256.26,
+      "churnRisk": "Medium"
+    },
+    {
+      "id": "BL-5714",
+      "name": "Cattaneo",
+      "age": 47,
+      "gender": "Male",
+      "country": "France",
+      "creditScore": 601,
+      "balance": 64430.06,
+      "products": 2,
+      "isActive": true,
+      "salary": 96517.97,
+      "churnRisk": "Medium"
+    },
+    {
+      "id": "BL-5779",
+      "name": "Kent",
+      "age": 30,
+      "gender": "Female",
+      "country": "Germany",
+      "creditScore": 627,
+      "balance": 57809.32,
+      "products": 1,
+      "isActive": false,
+      "salary": 188258.49,
+      "churnRisk": "High"
+    },
+    {
+      "id": "BL-5796",
+      "name": "Docherty",
+      "age": 48,
+      "gender": "Male",
+      "country": "Germany",
+      "creditScore": 745,
+      "balance": 96048.55,
+      "products": 1,
+      "isActive": false,
+      "salary": 74510.65,
+      "churnRisk": "High"
+    },
+    {
+      "id": "BL-5806",
+      "name": "Toosey",
+      "age": 38,
+      "gender": "Male",
+      "country": "France",
+      "creditScore": 532,
+      "balance": 0.0,
+      "products": 2,
+      "isActive": false,
+      "salary": 30583.95,
+      "churnRisk": "Critical"
+    },
+    {
+      "id": "BL-5878",
+      "name": "Bates",
+      "age": 29,
+      "gender": "Male",
+      "country": "Spain",
+      "creditScore": 631,
+      "balance": 0.0,
+      "products": 2,
+      "isActive": true,
+      "salary": 197963.46,
+      "churnRisk": "Medium"
+    },
+    {
+      "id": "BL-5879",
+      "name": "Riley",
+      "age": 28,
+      "gender": "Female",
+      "country": "France",
+      "creditScore": 845,
+      "balance": 0.0,
+      "products": 2,
+      "isActive": true,
+      "salary": 56185.98,
+      "churnRisk": "Low"
+    },
+    {
+      "id": "BL-5891",
+      "name": "Dipietro",
+      "age": 39,
+      "gender": "Male",
+      "country": "France",
+      "creditScore": 709,
+      "balance": 0.0,
+      "products": 2,
+      "isActive": false,
+      "salary": 56214.09,
+      "churnRisk": "High"
+    },
+    {
+      "id": "BL-5996",
+      "name": "Arnold",
+      "age": 44,
+      "gender": "Male",
+      "country": "France",
+      "creditScore": 653,
+      "balance": 0.0,
+      "products": 2,
+      "isActive": true,
+      "salary": 154639.72,
+      "churnRisk": "Medium"
+    }
+  ],
+  "queries": {
+    "top-regions": {
+      "headers": [
+        "Geography",
+        "Total_Customers",
+        "Avg_Credit_Score",
+        "Total_Deposits"
+      ],
+      "rows": [
+        [
+          "France",
+          "5,014",
+          "649.70",
+          "311,332,479.49"
+        ],
+        [
+          "Germany",
+          "2,509",
+          "651.50",
+          "300,402,861.38"
+        ],
+        [
+          "Spain",
+          "2,477",
+          "651.30",
+          "153,123,552.01"
+        ]
+      ]
+    },
+    "avg-balance": {
+      "headers": [
+        "NumOfProducts",
+        "Customer_Count",
+        "Avg_Balance",
+        "Avg_Salary"
+      ],
+      "rows": [
+        [
+          "1",
+          "5,084",
+          "98,551.87",
+          "99,487.26"
+        ],
+        [
+          "2",
+          "4,590",
+          "51,879.15",
+          "100,452.01"
+        ],
+        [
+          "3",
+          "266",
+          "75,458.33",
+          "104,318.13"
+        ],
+        [
+          "4",
+          "60",
+          "93,733.14",
+          "104,763.72"
+        ]
+      ]
+    },
+    "highest-churn": {
+      "headers": [
+        "Age_Group",
+        "IsActiveMember",
+        "Total_Customers",
+        "Churned_Customers",
+        "Churn_Rate_Percent"
+      ],
+      "rows": [
+        [
+          "Over 50",
+          "0 (Inactive)",
+          "425",
+          "361",
+          "84.94"
+        ],
+        [
+          "Over 50",
+          "1 (Active)",
+          "836",
+          "202",
+          "24.16"
+        ],
+        [
+          "30 to 50",
+          "0 (Inactive)",
+          "3,620",
+          "862",
+          "23.81"
+        ],
+        [
+          "30 to 50",
+          "1 (Active)",
+          "3,478",
+          "488",
+          "14.03"
+        ],
+        [
+          "Under 30",
+          "0 (Inactive)",
+          "804",
+          "79",
+          "9.83"
+        ],
+        [
+          "Under 30",
+          "1 (Active)",
+          "837",
+          "45",
+          "5.38"
+        ]
+      ]
+    },
+    "avg-salary": {
+      "headers": [
+        "Credit_Quintile",
+        "Min_Score",
+        "Max_Score",
+        "Avg_Balance",
+        "Avg_Salary"
+      ],
+      "rows": [
+        [
+          "1",
+          "350",
+          "566",
+          "75,956.76",
+          "100,585.01"
+        ],
+        [
+          "2",
+          "566",
+          "627",
+          "75,394.00",
+          "99,196.99"
+        ],
+        [
+          "3",
+          "627",
+          "678",
+          "77,716.52",
+          "99,553.58"
+        ],
+        [
+          "4",
+          "678",
+          "735",
+          "75,102.73",
+          "101,078.47"
+        ],
+        [
+          "5",
+          "735",
+          "850",
+          "78,259.45",
+          "100,037.15"
+        ]
+      ]
+    },
+    "customer-count": {
+      "headers": [
+        "Geography",
+        "VIP_Premium_Customers",
+        "Total_Asset_Value"
+      ],
+      "rows": [
+        [
+          "France",
+          "617",
+          "83,004,925.04"
+        ],
+        [
+          "Germany",
+          "617",
+          "79,940,265.99"
+        ],
+        [
+          "Spain",
+          "277",
+          "36,906,089.62"
+        ]
+      ]
+    }
+  }
+}

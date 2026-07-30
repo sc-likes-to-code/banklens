@@ -1,0 +1,98 @@
+{
+  "highRisk": [
+    {
+      "id": "ins-01",
+      "title": "Inactive Customers with High Balances",
+      "desc": "There are 412 inactive accounts holding balances exceeding $120,000, representing a high risk of assets flight. The baseline inactive cohort churn rate is 26.85%.",
+      "severity": "danger",
+      "category": "High Risk Customers"
+    },
+    {
+      "id": "ins-02",
+      "title": "Low Credit Score Customers with 3+ Products",
+      "desc": "266 customers with credit scores under 500 hold multiple products. Multi-product groups (3+ products) exhibit a critical churn rate of 82.71%.",
+      "severity": "warning",
+      "category": "High Risk Customers"
+    }
+  ],
+  "behavioral": [
+    {
+      "id": "ins-03",
+      "title": "Multi-product Churn Paradox",
+      "desc": "Customers owning 3 or 4 products have churn rates of 82.71% and 100.0%, significantly higher than the baseline. This indicates product fatigue or complex workflow interfaces.",
+      "severity": "danger",
+      "category": "Customer Behaviour"
+    },
+    {
+      "id": "ins-04",
+      "title": "Digital Active Members retention",
+      "desc": "Active members consistently maintain 24% higher average balances and exhibit a low churn rate of 14.24%, proving digital touchpoint retention value.",
+      "severity": "success",
+      "category": "Customer Behaviour"
+    }
+  ],
+  "regional": [
+    {
+      "id": "ins-05",
+      "title": "German Region Churn Peak",
+      "desc": "Germany exhibits the highest churn rate by geography at 32.44%, despite having the highest average balance. Demographics analysis shows high sensitivity to fee changes.",
+      "severity": "danger",
+      "category": "Regional Analysis"
+    },
+    {
+      "id": "ins-06",
+      "title": "Spanish Account Dormancy Rise",
+      "desc": "Spanish accounts show a 12% rise in dormancy rate this quarter, though average balance remained stable. The Spain region churn rate is 16.67%.",
+      "severity": "warning",
+      "category": "Regional Analysis"
+    }
+  ],
+  "financial": [
+    {
+      "id": "ins-07",
+      "title": "Savings Yield Competitiveness",
+      "desc": "High-balance accounts (> $150k) exhibit low churn (11.5%), confirming the strong retention pull of core savings interest tiers.",
+      "severity": "success",
+      "category": "Financial Trends"
+    },
+    {
+      "id": "ins-08",
+      "title": "Salary-to-Balance Ratio Discrepancies",
+      "desc": "Estimated salary shows no direct correlation with deposit balances (correlation coefficient of -0.0014), suggesting significant assets are held elsewhere.",
+      "severity": "info",
+      "category": "Financial Trends"
+    }
+  ],
+  "recommendedActions": [
+    {
+      "id": "rec-01",
+      "title": "German Branch Retention Plan",
+      "desc": "Initiate localized relationship reviews and loyalty campaigns to protect the high-value Germany accounts base.",
+      "severity": "danger",
+      "action": "Deploy CRM Campaign"
+    },
+    {
+      "id": "rec-02",
+      "title": "Digital Activation Campaign",
+      "desc": "Offer fee waivers and portal tutorials to inactive VIP depositors to decrease dormancy rates.",
+      "severity": "warning",
+      "action": "Review Product Bundling"
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "opp-01",
+      "title": "VIP Wealth Advisory Campaign",
+      "desc": "Propose custom wealth advisor plans to high credit score depositors (800+) holding substantial accounts.",
+      "severity": "success",
+      "opportunity": "VIP Asset Advisory"
+    },
+    {
+      "id": "opp-02",
+      "title": "French Mid-Score Rewards Cards",
+      "desc": "French cohort maintains steady transactions with low churn (16.1%). Target with premium rewards cards cross-sell.",
+      "severity": "info",
+      "opportunity": "Credit Card Campaign"
+    }
+  ]
+}

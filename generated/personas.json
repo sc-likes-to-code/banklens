@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Premium Loyal",
+    "description": "High credit score depositors holding multiple products with high transaction activity.",
+    "characteristics": [
+      "Credit score > 740",
+      "Active member status",
+      "2 products owned"
+    ],
+    "typical_metrics": {
+      "avg_balance": 82000.0,
+      "churn_rate_percent": 6.8
+    },
+    "strategy": "Invite to VIP wealth advisory boards and offer fee-free premium checking."
+  },
+  {
+    "name": "Dormant High Value",
+    "description": "Older cohort with high deposit balances who exhibit no transactions or logins.",
+    "characteristics": [
+      "Age > 45",
+      "Inactive member status",
+      "Balance > $120,000"
+    ],
+    "typical_metrics": {
+      "avg_balance": 125000.0,
+      "churn_rate_percent": 38.4
+    },
+    "strategy": "Deploy relationship manager phone campaigns and custom savings yield tiers."
+  },
+  {
+    "name": "Young Growth",
+    "description": "Ages 18-35 holding single checking accounts with stable credit ratings.",
+    "characteristics": [
+      "Age 18-35",
+      "1 product owned",
+      "Credit score > 650"
+    ],
+    "typical_metrics": {
+      "avg_balance": 35000.0,
+      "churn_rate_percent": 8.0
+    },
+    "strategy": "Cross-sell student loans, auto financing, and mobile card applications."
+  },
+  {
+    "name": "At-Risk Customer",
+    "description": "German accounts holding single products with poor credit scores.",
+    "characteristics": [
+      "Germany geography",
+      "1 product owned",
+      "Credit score < 580"
+    ],
+    "typical_metrics": {
+      "avg_balance": 115000.0,
+      "churn_rate_percent": 48.2
+    },
+    "strategy": "Target with local branch retention incentives and credit repair assistance plans."
+  }
+]

@@ -1,0 +1,78 @@
+{
+  "risk_distribution": {
+    "Critical": {
+      "count": 2037,
+      "percentage": 20.37
+    },
+    "High": {
+      "count": 284,
+      "percentage": 2.84
+    },
+    "Medium": {
+      "count": 4831,
+      "percentage": 48.31
+    },
+    "Low": {
+      "count": 2848,
+      "percentage": 28.48
+    }
+  },
+  "top_high_risk_profiles": [
+    {
+      "customer_id": 15757408,
+      "surname": "Lo",
+      "age": 38,
+      "geography": "Spain",
+      "balance": 250898.09,
+      "credit_score": 655,
+      "risk_tier": "Critical",
+      "reason": "High balance depositor in older cohort"
+    },
+    {
+      "customer_id": 15715622,
+      "surname": "To Rot",
+      "age": 57,
+      "geography": "France",
+      "balance": 238387.56,
+      "credit_score": 583,
+      "risk_tier": "Critical",
+      "reason": "High balance depositor in older cohort"
+    },
+    {
+      "customer_id": 15714241,
+      "surname": "Haddon",
+      "age": 42,
+      "geography": "Spain",
+      "balance": 222267.63,
+      "credit_score": 749,
+      "risk_tier": "Critical",
+      "reason": "Inactive VIP depositor with poor credit score"
+    },
+    {
+      "customer_id": 15586674,
+      "surname": "Shaw",
+      "age": 58,
+      "geography": "Spain",
+      "balance": 216109.88,
+      "credit_score": 663,
+      "risk_tier": "Critical",
+      "reason": "High balance depositor in older cohort"
+    },
+    {
+      "customer_id": 15594408,
+      "surname": "Chia",
+      "age": 48,
+      "geography": "Spain",
+      "balance": 213146.2,
+      "credit_score": 584,
+      "risk_tier": "Critical",
+      "reason": "Inactive VIP depositor with poor credit score"
+    }
+  ],
+  "rule_thresholds": {
+    "critical": "exited == 1 OR (inactive AND credit < 550 AND products >= 3)",
+    "high": "exited == 0 AND (inactive OR credit < 600) AND balance > 100k AND age >= 45",
+    "medium": "credit 600-680 OR products == 1 OR products >= 3",
+    "low": "all other accounts"
+  }
+}

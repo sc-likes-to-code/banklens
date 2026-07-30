@@ -1,0 +1,295 @@
+{
+  "age": {
+    "18-25": {
+      "customer_count": 611,
+      "average_balance": 75095.8,
+      "average_salary": 102093.9,
+      "average_credit_score": 651.2,
+      "churn_percentage": 7.53
+    },
+    "26-35": {
+      "customer_count": 3542,
+      "average_balance": 74127.81,
+      "average_salary": 99733.15,
+      "average_credit_score": 650.5,
+      "churn_percentage": 8.5
+    },
+    "36-45": {
+      "customer_count": 3736,
+      "average_balance": 76830.51,
+      "average_salary": 100356.95,
+      "average_credit_score": 651.7,
+      "churn_percentage": 19.62
+    },
+    "46-60": {
+      "customer_count": 1647,
+      "average_balance": 81500.48,
+      "average_salary": 100063.2,
+      "average_credit_score": 646.5,
+      "churn_percentage": 51.12
+    },
+    "60+": {
+      "customer_count": 464,
+      "average_balance": 75742.6,
+      "average_salary": 98126.18,
+      "average_credit_score": 654.5,
+      "churn_percentage": 24.78
+    }
+  },
+  "credit_score": {
+    "Poor": {
+      "customer_count": 2362,
+      "average_balance": 75900.47,
+      "average_salary": 100715.36,
+      "average_credit_score": 522.0,
+      "churn_percentage": 22.02
+    },
+    "Fair": {
+      "customer_count": 3331,
+      "average_balance": 76919.46,
+      "average_salary": 99406.52,
+      "average_credit_score": 626.1,
+      "churn_percentage": 20.56
+    },
+    "Good": {
+      "customer_count": 2428,
+      "average_balance": 74979.0,
+      "average_salary": 100523.54,
+      "average_credit_score": 701.9,
+      "churn_percentage": 18.62
+    },
+    "Excellent": {
+      "customer_count": 1879,
+      "average_balance": 78400.35,
+      "average_salary": 99956.59,
+      "average_credit_score": 788.9,
+      "churn_percentage": 20.22
+    }
+  },
+  "balance": {
+    "Low": {
+      "customer_count": 3692,
+      "average_balance": 801.34,
+      "average_salary": 99049.16,
+      "average_credit_score": 649.6,
+      "churn_percentage": 14.25
+    },
+    "Medium": {
+      "customer_count": 3127,
+      "average_balance": 97520.15,
+      "average_salary": 100659.59,
+      "average_credit_score": 652.2,
+      "churn_percentage": 23.86
+    },
+    "High": {
+      "customer_count": 3181,
+      "average_balance": 143651.31,
+      "average_salary": 100738.88,
+      "average_credit_score": 650.0,
+      "churn_percentage": 24.05
+    }
+  },
+  "estimated_salary": {
+    "Low": {
+      "customer_count": 2453,
+      "average_balance": 75287.6,
+      "average_salary": 24926.07,
+      "average_credit_score": 652.7,
+      "churn_percentage": 19.93
+    },
+    "Medium": {
+      "customer_count": 3564,
+      "average_balance": 76474.11,
+      "average_salary": 84918.95,
+      "average_credit_score": 649.4,
+      "churn_percentage": 20.06
+    },
+    "High": {
+      "customer_count": 3983,
+      "average_balance": 77234.41,
+      "average_salary": 159956.72,
+      "average_credit_score": 650.2,
+      "churn_percentage": 20.91
+    }
+  },
+  "geography": {
+    "France": {
+      "customer_count": 5014,
+      "average_balance": 62092.64,
+      "average_salary": 99899.18,
+      "average_credit_score": 649.7,
+      "churn_percentage": 16.15
+    },
+    "Germany": {
+      "customer_count": 2509,
+      "average_balance": 119730.12,
+      "average_salary": 101113.44,
+      "average_credit_score": 651.5,
+      "churn_percentage": 32.44
+    },
+    "Spain": {
+      "customer_count": 2477,
+      "average_balance": 61818.15,
+      "average_salary": 99440.57,
+      "average_credit_score": 651.3,
+      "churn_percentage": 16.67
+    }
+  },
+  "gender": {
+    "Female": {
+      "customer_count": 4543,
+      "average_balance": 75659.37,
+      "average_salary": 100601.54,
+      "average_credit_score": 650.8,
+      "churn_percentage": 25.07
+    },
+    "Male": {
+      "customer_count": 5457,
+      "average_balance": 77173.97,
+      "average_salary": 99664.58,
+      "average_credit_score": 650.3,
+      "churn_percentage": 16.46
+    }
+  },
+  "products_owned": {
+    "1": {
+      "customer_count": 5084,
+      "average_balance": 98551.87,
+      "average_salary": 99487.26,
+      "average_credit_score": 649.1,
+      "churn_percentage": 27.71
+    },
+    "2": {
+      "customer_count": 4590,
+      "average_balance": 51879.15,
+      "average_salary": 100452.01,
+      "average_credit_score": 652.2,
+      "churn_percentage": 7.58
+    },
+    "3": {
+      "customer_count": 266,
+      "average_balance": 75458.33,
+      "average_salary": 104318.13,
+      "average_credit_score": 648.1,
+      "churn_percentage": 82.71
+    },
+    "4": {
+      "customer_count": 60,
+      "average_balance": 93733.14,
+      "average_salary": 104763.72,
+      "average_credit_score": 653.6,
+      "churn_percentage": 100.0
+    }
+  },
+  "tenure": {
+    "0": {
+      "customer_count": 413,
+      "average_balance": 79878.91,
+      "average_salary": 102374.58,
+      "average_credit_score": 652.0,
+      "churn_percentage": 23.0
+    },
+    "1": {
+      "customer_count": 1035,
+      "average_balance": 78555.38,
+      "average_salary": 100468.62,
+      "average_credit_score": 648.8,
+      "churn_percentage": 22.42
+    },
+    "2": {
+      "customer_count": 1048,
+      "average_balance": 76839.63,
+      "average_salary": 98312.36,
+      "average_credit_score": 652.8,
+      "churn_percentage": 19.18
+    },
+    "3": {
+      "customer_count": 1009,
+      "average_balance": 77668.06,
+      "average_salary": 97667.2,
+      "average_credit_score": 650.5,
+      "churn_percentage": 21.11
+    },
+    "4": {
+      "customer_count": 989,
+      "average_balance": 74059.39,
+      "average_salary": 99867.78,
+      "average_credit_score": 651.5,
+      "churn_percentage": 20.53
+    },
+    "5": {
+      "customer_count": 1012,
+      "average_balance": 76444.28,
+      "average_salary": 101286.01,
+      "average_credit_score": 650.5,
+      "churn_percentage": 20.65
+    },
+    "6": {
+      "customer_count": 967,
+      "average_balance": 74403.94,
+      "average_salary": 99168.73,
+      "average_credit_score": 647.4,
+      "churn_percentage": 20.27
+    },
+    "7": {
+      "customer_count": 1028,
+      "average_balance": 75551.63,
+      "average_salary": 101257.24,
+      "average_credit_score": 649.6,
+      "churn_percentage": 17.22
+    },
+    "8": {
+      "customer_count": 1025,
+      "average_balance": 77936.6,
+      "average_salary": 101072.1,
+      "average_credit_score": 647.7,
+      "churn_percentage": 19.22
+    },
+    "9": {
+      "customer_count": 984,
+      "average_balance": 76562.54,
+      "average_salary": 99416.71,
+      "average_credit_score": 653.6,
+      "churn_percentage": 21.65
+    },
+    "10": {
+      "customer_count": 490,
+      "average_balance": 73927.5,
+      "average_salary": 102805.91,
+      "average_credit_score": 653.7,
+      "churn_percentage": 20.61
+    }
+  },
+  "activity_status": {
+    "Inactive": {
+      "customer_count": 4849,
+      "average_balance": 77134.38,
+      "average_salary": 100767.2,
+      "average_credit_score": 648.0,
+      "churn_percentage": 26.85
+    },
+    "Active": {
+      "customer_count": 5151,
+      "average_balance": 75875.42,
+      "average_salary": 99452.97,
+      "average_credit_score": 652.9,
+      "churn_percentage": 14.27
+    }
+  },
+  "card_holder_status": {
+    "Non-Holder": {
+      "customer_count": 2945,
+      "average_balance": 77920.79,
+      "average_salary": 100974.4,
+      "average_credit_score": 651.3,
+      "churn_percentage": 20.81
+    },
+    "Card Holder": {
+      "customer_count": 7055,
+      "average_balance": 75886.91,
+      "average_salary": 99721.16,
+      "average_credit_score": 650.2,
+      "churn_percentage": 20.18
+    }
+  }
+}
