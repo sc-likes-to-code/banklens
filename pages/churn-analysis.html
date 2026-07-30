@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Churn Analysis - BankLens</title>
+  
+  <!-- Google Fonts - Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- CSS Assets -->
+  <link rel="stylesheet" href="../assets/css/variables.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/animations.css">
+  <link rel="stylesheet" href="../assets/css/pages.css">
+  <link rel="stylesheet" href="../assets/css/responsive.css">
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <div class="app-container">
+    <div class="sidebar-overlay"></div>
+
+    <!-- START COMPONENT: sidebar.html -->
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <div class="sidebar-logo">B</div>
+        <span class="sidebar-brand-name">BankLens</span>
+      </div>
+
+      <div class="sidebar-menu-wrapper">
+        <h4 class="sidebar-menu-label">Analytics Hub</h4>
+        <ul class="sidebar-menu-list">
+          <li class="sidebar-menu-item">
+            <a href="dashboard.html" class="sidebar-menu-link">
+              <i data-lucide="layout-dashboard"></i>
+              <span>Dashboard</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="customer-analytics.html" class="sidebar-menu-link">
+              <i data-lucide="users"></i>
+              <span>Customer Analytics</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item active">
+            <a href="churn-analysis.html" class="sidebar-menu-link">
+              <i data-lucide="user-x"></i>
+              <span>Churn Analysis</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="sql-analytics.html" class="sidebar-menu-link">
+              <i data-lucide="terminal"></i>
+              <span>SQL Analytics</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="business-insights.html" class="sidebar-menu-link">
+              <i data-lucide="lightbulb"></i>
+              <span>Business Insights</span>
+            </a>
+          </li>
+        </ul>
+
+        <h4 class="sidebar-menu-label" style="margin-top: var(--spacing-lg)">Platform</h4>
+        <ul class="sidebar-menu-list">
+          <li class="sidebar-menu-item">
+            <a href="system-control.html" class="sidebar-menu-link">
+              <i data-lucide="sliders"></i>
+              <span>Control Center</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="about.html" class="sidebar-menu-link">
+              <i data-lucide="info"></i>
+              <span>About</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="sidebar-footer">
+        <a href="settings.html" class="sidebar-menu-link" style="padding: var(--spacing-sm) var(--spacing-md); border-radius: var(--radius-md);">
+          <i data-lucide="settings"></i>
+          <span>Settings</span>
+        </a>
+        
+        <button class="theme-toggle-btn">
+          <div class="flex align-center gap-sm">
+            <i data-lucide="moon" class="theme-toggle-icon"></i>
+            <span class="theme-toggle-label">Dark Mode</span>
+          </div>
+          <span class="text-xs color-muted">Ctrl + /</span>
+        </button>
+      </div>
+    </aside>
+    <!-- END COMPONENT: sidebar.html -->
+
+    <div class="main-wrapper">
+      
+      <!-- START COMPONENT: navbar.html -->
+      <header class="navbar">
+        <div class="navbar-left">
+          <button class="menu-toggle-btn">
+            <i data-lucide="menu"></i>
+          </button>
+          
+          <div class="navbar-search">
+            <i data-lucide="search"></i>
+            <input type="text" placeholder="Search analytics or queries..." class="navbar-search-input">
+          </div>
+        </div>
+
+        <div class="navbar-right">
+          <span class="navbar-date"></span>
+          
+          <div class="navbar-actions">
+            <div class="dropdown">
+              <button class="navbar-action-btn dropdown-trigger">
+                <i data-lucide="bell"></i>
+                <span class="badge-dot"></span>
+              </button>
+              <div class="dropdown-menu">
+                <h5 class="p-4" style="border-bottom: 1px solid var(--border-color); font-size: 0.825rem;">Notifications</h5>
+                <a href="#" class="dropdown-item">
+                  <i data-lucide="alert-triangle" class="color-danger" style="font-size: 0.8rem;"></i>
+                  <div class="flex flex-col">
+                    <span class="text-xs text-bold">German Churn Warning</span>
+                    <span class="text-xs color-muted">32.4% rate flagged</span>
+                  </div>
+                </a>
+                <a href="#" class="dropdown-item">
+                  <i data-lucide="users" class="color-success" style="font-size: 0.8rem;"></i>
+                  <div class="flex flex-col">
+                    <span class="text-xs text-bold">German Customers Synced</span>
+                    <span class="text-xs color-muted">10,000 database items active</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+            
+            <div class="dropdown">
+              <div class="navbar-profile dropdown-trigger">
+                <div class="navbar-avatar">JD</div>
+                <span class="navbar-user-name">John Doe</span>
+                <i data-lucide="chevron-down" style="font-size: 0.8rem; color: var(--text-muted);"></i>
+              </div>
+              <div class="dropdown-menu">
+                <a href="profile.html" class="dropdown-item">
+                  <i data-lucide="user" style="font-size: 0.875rem;"></i>
+                  <span>My Profile</span>
+                </a>
+                <a href="settings.html" class="dropdown-item">
+                  <i data-lucide="settings" style="font-size: 0.875rem;"></i>
+                  <span>Account Settings</span>
+                </a>
+                <a href="#" class="dropdown-item" style="border-top: 1px solid var(--border-color); color: var(--danger);">
+                  <i data-lucide="log-out" style="font-size: 0.875rem;"></i>
+                  <span>Log Out</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+      <!-- END COMPONENT: navbar.html -->
+
+      <main class="content-area">
+        <section class="page-header">
+          <h1 class="page-title">Dedicated Attrition & Churn Analysis</h1>
+          <p class="page-subtitle">Granular visual breakdowns of customer churn percentages across segments.</p>
+        </section>
+
+        <!-- SKELETON PLACEHOLDER -->
+        <div class="skeleton-wrapper">
+          <div class="grid grid-cols-2 gap-lg">
+            <div class="card p-6"><div class="skeleton skeleton-title"></div><div class="skeleton skeleton-rect"></div></div>
+            <div class="card p-6"><div class="skeleton skeleton-title"></div><div class="skeleton skeleton-rect"></div></div>
+          </div>
+        </div>
+
+        <!-- REAL DATA -->
+        <div class="content-loaded-wrapper hidden">
+          
+          <div class="churn-page-grid">
+            
+            <!-- 1. Churn by Age -->
+            <div class="card chart-card reveal-on-scroll">
+              <div class="card-title-wrapper">
+                <h3 class="card-title">Churn by Age Group</h3>
+                <span class="badge badge-danger">High Risk</span>
+              </div>
+              <div class="chart-container">
+                <canvas id="chart-churn-age"></canvas>
+              </div>
+              <div class="churn-observation-box">
+                <strong>Observation:</strong> Customers aged 46-60 exhibit an exceptionally high churn rate of 34.6%, indicating significant retirement/wealth transfer churn.
+              </div>
+            </div>
+
+            <!-- 2. Churn by Gender -->
+            <div class="card chart-card reveal-on-scroll">
+              <div class="card-title-wrapper">
+                <h3 class="card-title">Churn by Gender Split</h3>
+                <span class="badge badge-warning">Medium Risk</span>
+              </div>
+              <div class="chart-container">
+                <canvas id="chart-churn-gender"></canvas>
+              </div>
+              <div class="churn-observation-box">
+                <strong>Observation:</strong> Female customers demonstrate a higher churn rate (25.1%) compared to male customers (16.4%).
+              </div>
+            </div>
+
+            <!-- 3. Churn by Geography -->
+            <div class="card chart-card reveal-on-scroll">
+              <div class="card-title-wrapper">
+                <h3 class="card-title">Churn by Geographic Region</h3>
+                <span class="badge badge-danger">Critical</span>
+              </div>
+              <div class="chart-container">
+                <canvas id="chart-churn-geography"></canvas>
+              </div>
+              <div class="churn-observation-box">
+                <strong>Observation:</strong> Germany leads in churn at 32.4%, double that of France or Spain, indicating severe regional account attrition.
+              </div>
+            </div>
+
+            <!-- 4. Churn by Balance -->
+            <div class="card chart-card reveal-on-scroll">
+              <div class="card-title-wrapper">
+                <h3 class="card-title">Churn by Account Balance Range</h3>
+                <span class="badge badge-warning">Medium Risk</span>
+              </div>
+              <div class="chart-container">
+                <canvas id="chart-churn-balance"></canvas>
+              </div>
+              <div class="churn-observation-box">
+                <strong>Observation:</strong> Accounts with balances under $20k have the highest attrition (28.4%). Customers with balances over $150k are highly stable (11.5% churn).
+              </div>
+            </div>
+
+            <!-- 5. Churn by Credit Score -->
+            <div class="card chart-card reveal-on-scroll">
+              <div class="card-title-wrapper">
+                <h3 class="card-title">Churn by Credit Score Tier</h3>
+                <span class="badge badge-danger">High Risk</span>
+              </div>
+              <div class="chart-container">
+                <canvas id="chart-churn-credit"></canvas>
+              </div>
+              <div class="churn-observation-box">
+                <strong>Observation:</strong> Poor credit score holders (&lt; 580) exhibit critical churn levels of 38.6%, suggesting financial distress correlations.
+              </div>
+            </div>
+
+            <!-- 6. Churn by Products -->
+            <div class="card chart-card reveal-on-scroll">
+              <div class="card-title-wrapper">
+                <h3 class="card-title">Churn by Active Products Owned</h3>
+                <span class="badge badge-danger">Critical</span>
+              </div>
+              <div class="chart-container">
+                <canvas id="chart-churn-products"></canvas>
+              </div>
+              <div class="churn-observation-box">
+                <strong>Observation:</strong> Customers holding 3 or 4 products have extreme churn rates (82.7% and 100%), highlighting critical multi-product retention issues.
+              </div>
+            </div>
+
+            <!-- 7. Churn by Activity Status -->
+            <div class="card chart-card reveal-on-scroll" style="grid-column: span 2;">
+              <div class="card-title-wrapper">
+                <h3 class="card-title">Churn by Customer Activity Status</h3>
+                <span class="badge badge-warning">Medium Risk</span>
+              </div>
+              <div class="chart-container">
+                <canvas id="chart-churn-activity"></canvas>
+              </div>
+              <div class="churn-observation-box">
+                <strong>Observation:</strong> Inactive members exhibit twice the churn rate (26.8%) of active members (14.2%).
+              </div>
+            </div>
+
+          </div>
+
+          <!-- START COMPONENT: footer.html -->
+          <footer class="footer" style="padding: var(--spacing-xl) 0; margin-top: var(--spacing-xxl); border-top: 1px solid var(--border-color); display: flex; align-items: center; justify-content: space-between; font-size: 0.825rem; color: var(--text-muted);">
+            <div>
+              <span>&copy; 2026 BankLens Platform. All rights reserved.</span>
+            </div>
+            
+          </footer>
+          <!-- END COMPONENT: footer.html -->
+
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Application scripts -->
+  <script src="../assets/js/mock-data.js"></script>
+  <script src="../assets/js/services/config.js"></script>
+  <script src="../assets/js/utils/helpers.js"></script>
+  <script src="../assets/js/services/cacheService.js"></script>
+  <script src="../assets/js/services/jsonService.js"></script>
+  <script src="../assets/js/services/dataService.js"></script>
+  <script src="../assets/js/renderers/kpiRenderer.js"></script>
+  <script src="../assets/js/renderers/chartRenderer.js"></script>
+  <script src="../assets/js/renderers/tableRenderer.js"></script>
+  <script src="../assets/js/renderers/insightRenderer.js"></script>
+  <script src="../assets/js/navigation.js"></script>
+  <script src="../assets/js/animations.js"></script>
+  <script src="../assets/js/components.js"></script>
+  <script src="../assets/js/app.js"></script>
+  <script src="../assets/js/services/systemControl.js"></script>
+</body>
+</html>

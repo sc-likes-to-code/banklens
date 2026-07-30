@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Profile - BankLens</title>
+  
+  <!-- Font Styles -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind/CSS Layout variables stylesheets -->
+  <link rel="stylesheet" href="../assets/css/variables.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/animations.css">
+  <link rel="stylesheet" href="../assets/css/pages.css">
+  <link rel="stylesheet" href="../assets/css/responsive.css">
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  
+  <div class="app-container">
+    <div class="sidebar-overlay"></div>
+    
+    <!-- START COMPONENT: sidebar.html -->
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <div class="sidebar-logo">B</div>
+        <span class="sidebar-brand-name">BankLens</span>
+      </div>
+      
+      <div class="sidebar-menu-wrapper">
+        <h4 class="sidebar-menu-label">Analytics Hub</h4>
+        <ul class="sidebar-menu-list">
+          <li class="sidebar-menu-item">
+            <a href="dashboard.html" class="sidebar-menu-link">
+              <i data-lucide="layout-dashboard"></i>
+              <span>Dashboard</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="customer-analytics.html" class="sidebar-menu-link">
+              <i data-lucide="users"></i>
+              <span>Customer Analytics</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="churn-analysis.html" class="sidebar-menu-link">
+              <i data-lucide="user-x"></i>
+              <span>Churn Analysis</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="sql-analytics.html" class="sidebar-menu-link">
+              <i data-lucide="terminal"></i>
+              <span>SQL Analytics</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="business-insights.html" class="sidebar-menu-link">
+              <i data-lucide="lightbulb"></i>
+              <span>Business Insights</span>
+            </a>
+          </li>
+        </ul>
+
+        <h4 class="sidebar-menu-label" style="margin-top: var(--spacing-lg)">Platform</h4>
+        <ul class="sidebar-menu-list">
+          <li class="sidebar-menu-item">
+            <a href="system-control.html" class="sidebar-menu-link">
+              <i data-lucide="sliders"></i>
+              <span>Control Center</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="about.html" class="sidebar-menu-link">
+              <i data-lucide="info"></i>
+              <span>About</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="sidebar-footer">
+        <a href="settings.html" class="sidebar-menu-link" style="padding: var(--spacing-sm) var(--spacing-md); border-radius: var(--radius-md);">
+          <i data-lucide="settings"></i>
+          <span>Settings</span>
+        </a>
+        
+        <button class="theme-toggle-btn">
+          <div class="flex align-center gap-sm">
+            <i data-lucide="moon" class="theme-toggle-icon"></i>
+            <span class="theme-toggle-label">Dark Mode</span>
+          </div>
+          <span class="text-xs color-muted">Ctrl + /</span>
+        </button>
+      </div>
+    </aside>
+    <!-- END COMPONENT: sidebar.html -->
+
+    <div class="main-wrapper">
+      
+      <!-- START COMPONENT: navbar.html -->
+      <header class="navbar">
+        <div class="navbar-left">
+          <button class="menu-toggle-btn">
+            <i data-lucide="menu"></i>
+          </button>
+          
+          <div class="navbar-search">
+            <i data-lucide="search"></i>
+            <input type="text" placeholder="Search analytics or queries..." class="navbar-search-input">
+          </div>
+        </div>
+
+        <div class="navbar-right">
+          <span class="navbar-date"></span>
+          
+          <div class="navbar-actions">
+            <div class="dropdown">
+              <button class="navbar-action-btn dropdown-trigger">
+                <i data-lucide="bell"></i>
+                <span class="badge-dot"></span>
+              </button>
+              <div class="dropdown-menu">
+                <h5 class="p-4" style="border-bottom: 1px solid var(--border-color); font-size: 0.825rem;">Notifications</h5>
+                <a href="#" class="dropdown-item">
+                  <i data-lucide="alert-triangle" class="color-danger" style="font-size: 0.8rem;"></i>
+                  <div class="flex flex-col">
+                    <span class="text-xs text-bold">German Churn Warning</span>
+                    <span class="text-xs color-muted">32.4% rate flagged</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+            
+            <div class="dropdown">
+              <div class="navbar-profile dropdown-trigger">
+                <div class="navbar-avatar">JD</div>
+                <span class="navbar-user-name">John Doe</span>
+                <i data-lucide="chevron-down" style="font-size: 0.8rem; color: var(--text-muted);"></i>
+              </div>
+              <div class="dropdown-menu">
+                <a href="profile.html" class="dropdown-item active"><i data-lucide="user"></i><span>My Profile</span></a>
+                <a href="settings.html" class="dropdown-item"><i data-lucide="settings"></i><span>Account Settings</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+      <!-- END COMPONENT: navbar.html -->
+
+      <main class="content-area">
+        <section class="page-header">
+          <h1 class="page-title">Executive Profile</h1>
+          <p class="page-subtitle">View authorized analytical permissions, portfolio status summaries, and system access registers.</p>
+        </section>
+
+        <!-- Profile details layout -->
+        <div class="grid grid-cols-3 gap-lg">
+          
+          <!-- Column 1: Info card -->
+          <div class="flex flex-col gap-lg">
+            
+            <!-- Profile Dossier details -->
+            <div class="card flex flex-col align-center text-center p-6">
+              <div class="navbar-avatar mb-4" style="width: 80px; height: 80px; font-size: 2.25rem;">JD</div>
+              <h2 class="text-bold style-h2" style="font-size: 1.25rem;">John Doe</h2>
+              <p class="text-xs color-primary text-semibold uppercase mt-1">Executive Portfolio Manager</p>
+              <p class="text-xs color-muted mt-2">Department: Wealth Retention & Churn Control</p>
+              
+              <div class="w-full mt-6 pt-4 text-xs text-left color-muted" style="border-top: 1px solid var(--border-color)">
+                <div class="flex justify-between py-1"><span>Email:</span><strong class="color-primary">john.doe@banklens.com</strong></div>
+                <div class="flex justify-between py-1"><span>Phone:</span><strong class="color-primary">+1 (555) 234-5678</strong></div>
+                <div class="flex justify-between py-1"><span>Role Status:</span><span class="color-success text-bold">Authorized (Active)</span></div>
+              </div>
+            </div>
+
+            <!-- Credentials scopes -->
+            <div class="card">
+              <h3 class="card-title mb-4">Authorized Scopes</h3>
+              <div class="flex flex-wrap gap-xs">
+                <span class="badge" style="background-color: var(--primary-light); color: var(--primary); padding: 4px 8px; border-radius: 4px; font-size: 11px; font-weight: 600;">db:read</span>
+                <span class="badge" style="background-color: var(--primary-light); color: var(--primary); padding: 4px 8px; border-radius: 4px; font-size: 11px; font-weight: 600;">bi:execute</span>
+                <span class="badge" style="background-color: var(--primary-light); color: var(--primary); padding: 4px 8px; border-radius: 4px; font-size: 11px; font-weight: 600;">sql:explorer</span>
+                <span class="badge" style="background-color: var(--primary-light); color: var(--primary); padding: 4px 8px; border-radius: 4px; font-size: 11px; font-weight: 600;">export:csv</span>
+                <span class="badge" style="background-color: var(--primary-light); color: var(--primary); padding: 4px 8px; border-radius: 4px; font-size: 11px; font-weight: 600;">export:pdf</span>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Column 2 & 3: Portfolios & Logs -->
+          <div class="flex flex-col gap-lg" style="grid-column: span 2;">
+            
+            <!-- Portfolio Overview KPI row -->
+            <div class="card grid grid-cols-3 gap-md">
+              <div class="p-2" style="border-right: 1px solid var(--border-color)">
+                <span class="text-xs color-muted uppercase text-bold">Managed Accounts</span>
+                <p class="text-semibold text-lg mt-2 color-primary">10,000 clients</p>
+              </div>
+              <div class="p-2" style="border-right: 1px solid var(--border-color)">
+                <span class="text-xs color-muted uppercase text-bold">Avg Client Balance</span>
+                <p class="text-semibold text-lg mt-2 color-success">$76,485.89</p>
+              </div>
+              <div class="p-2">
+                <span class="text-xs color-muted uppercase text-bold">System Auth Level</span>
+                <p class="text-semibold text-lg mt-2 color-warning">Administrator</p>
+              </div>
+            </div>
+
+            <!-- Operations Audit Logs -->
+            <div class="card">
+              <h3 class="card-title mb-4">Operations Audit Log</h3>
+              
+              <div style="overflow-x: auto;">
+                <table class="w-full text-xs text-left">
+                  <thead>
+                    <tr style="border-bottom: 2px solid var(--border-color);">
+                      <th class="pb-3 text-semibold color-muted">Timestamp</th>
+                      <th class="pb-3 text-semibold color-muted">Action Taken</th>
+                      <th class="pb-3 text-semibold color-muted">Target Module</th>
+                      <th class="pb-3 text-semibold color-muted">Status</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr style="border-bottom: 1px solid var(--border-color);">
+                      <td class="py-3">Today 23:44</td>
+                      <td>Refreshed JSON compilation pipeline</td>
+                      <td>Control Center</td>
+                      <td><span class="color-success text-bold">SUCCESS</span></td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid var(--border-color);">
+                      <td class="py-3">Today 23:22</td>
+                      <td>Executed Business Intelligence recommendations engine</td>
+                      <td>python/insights.py</td>
+                      <td><span class="color-success text-bold">SUCCESS</span></td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid var(--border-color);">
+                      <td class="py-3">Today 17:50</td>
+                      <td>Filtered Region records density table</td>
+                      <td>Dashboard Analytics</td>
+                      <td><span class="color-success text-bold">SUCCESS</span></td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid var(--border-color);">
+                      <td class="py-3">Yesterday</td>
+                      <td>Executed custom NTILE SQL query console</td>
+                      <td>SQL Explorer</td>
+                      <td><span class="color-success text-bold">SUCCESS</span></td>
+                    </tr>
+                    <tr>
+                      <td class="py-3">July 29</td>
+                      <td>Exported recent customer ledger dataset</td>
+                      <td>Dashboard</td>
+                      <td><span class="color-success text-bold">SUCCESS</span></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- FOOTER Component -->
+        <footer class="footer" style="padding: var(--spacing-xl) 0; margin-top: var(--spacing-xxl); border-top: 1px solid var(--border-color); display: flex; align-items: center; justify-content: space-between; font-size: 0.825rem; color: var(--text-muted);">
+          <div>
+            <span>&copy; 2026 BankLens Platform. All rights reserved.</span>
+          </div>
+          <div class="flex gap-md">
+            <span>Security Audit Log</span>
+            <span>&bull;</span>
+            <span class="color-primary" style="font-weight: 500;">Online Session</span>
+          </div>
+        </footer>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- Application scripts -->
+  <script src="../assets/js/mock-data.js"></script>
+  <script src="../assets/js/services/config.js"></script>
+  <script src="../assets/js/utils/helpers.js"></script>
+  <script src="../assets/js/services/cacheService.js"></script>
+  <script src="../assets/js/services/jsonService.js"></script>
+  <script src="../assets/js/services/dataService.js"></script>
+  <script src="../assets/js/renderers/kpiRenderer.js"></script>
+  <script src="../assets/js/renderers/chartRenderer.js"></script>
+  <script src="../assets/js/renderers/tableRenderer.js"></script>
+  <script src="../assets/js/renderers/insightRenderer.js"></script>
+  
+  <script src="../assets/js/navigation.js"></script>
+  <script src="../assets/js/animations.js"></script>
+  <script src="../assets/js/components.js"></script>
+  <script src="../assets/js/app.js"></script>
+  
+  <!-- Search/Control Center Scripts -->
+  <script src="../assets/js/services/systemControl.js"></script>
+</body>
+</html>

@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BankLens Executive Business Intelligence Report</title>
+  <style>
+    :root {
+      --primary: #0f172a;
+      --secondary: #475569;
+      --accent: #2563eb;
+      --border: #e2e8f0;
+      --bg: #ffffff;
+      --text: #0f172a;
+    }
+    
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background-color: var(--bg);
+      line-height: 1.6;
+      padding: 40px;
+    }
+
+    .report-header {
+      border-bottom: 2px solid var(--primary);
+      padding-bottom: 20px;
+      margin-bottom: 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .meta-details {
+      text-align: right;
+      font-size: 12px;
+      color: var(--secondary);
+    }
+
+    h1 {
+      font-size: 26px;
+      margin-bottom: 10px;
+      letter-spacing: -0.02em;
+    }
+
+    h2 {
+      font-size: 18px;
+      color: var(--primary);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 8px;
+      margin: 30px 0 15px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    p {
+      font-size: 14px;
+      color: var(--secondary);
+      margin-bottom: 15px;
+    }
+
+    /* KPIs Grid */
+    .kpis-grid {
+      display: grid;
+      grid-template-cols: repeat(3, 1fr);
+      gap: 15px;
+      margin-bottom: 30px;
+    }
+
+    .kpi-card {
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 15px;
+      background-color: #f8fafc;
+    }
+
+    .kpi-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      font-weight: 600;
+      color: var(--secondary);
+    }
+
+    .kpi-value {
+      font-size: 20px;
+      font-weight: 700;
+      margin-top: 5px;
+      color: var(--primary);
+    }
+
+    /* List Tables styles */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 25px;
+      font-size: 13px;
+    }
+
+    th {
+      background-color: #f1f5f9;
+      font-weight: 600;
+      text-align: left;
+      padding: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    td {
+      padding: 10px;
+      border-bottom: 1px solid var(--border);
+      color: var(--secondary);
+    }
+
+    /* Recommendations block */
+    .rec-item {
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 15px;
+      margin-bottom: 15px;
+      background-color: #fafafa;
+    }
+
+    .rec-title-row {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 8px;
+    }
+
+    .rec-title {
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--primary);
+    }
+
+    .priority-badge {
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+
+    .priority-badge.Critical { background-color: #fee2e2; color: #991b1b; }
+    .priority-badge.High { background-color: #ffedd5; color: #9a3412; }
+    .priority-badge.Medium { background-color: #fef9c3; color: #854d0e; }
+
+    /* Print utility button */
+    .print-bar {
+      background-color: #f8fafc;
+      border: 1px solid var(--border);
+      padding: 15px;
+      border-radius: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      padding: 8px 16px;
+      background-color: var(--accent);
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 13px;
+    }
+
+    @media print {
+      .print-bar {
+        display: none;
+      }
+      body {
+        padding: 0;
+      }
+    }
+  </style>
+  
+  <!-- Loading script logic -->
+  <script src="../assets/js/services/config.js"></script>
+  <script src="../assets/js/utils/helpers.js"></script>
+  <script src="../assets/js/services/cacheService.js"></script>
+  <script src="../assets/js/services/jsonService.js"></script>
+  <script src="../assets/js/services/dataService.js"></script>
+</head>
+<body>
+
+  <!-- Print action bar -->
+  <div class="print-bar">
+    <div>
+      <h4 style="font-size: 14px; margin-bottom: 2px;">Report Generated Successfully</h4>
+      <p style="font-size: 11px; margin-bottom: 0;">This document compiles real database metrics suited for management review.</p>
+    </div>
+    <button class="btn" onclick="window.print()"><i data-lucide="printer"></i> Print / Save as PDF</button>
+  </div>
+
+  <header class="report-header">
+    <div>
+      <div class="logo">BankLens Platform</div>
+      <p style="margin-bottom: 0; font-size: 12px;">Data-Driven Intelligence Dashboard</p>
+    </div>
+    <div class="meta-details">
+      <p style="margin-bottom: 2px;">Generated: <strong class="report-date">July 30, 2026</strong></p>
+      <p style="margin-bottom: 2px;">Dataset: <strong>cleaned_bank_churn.csv</strong></p>
+      <p>Records: <strong>10,000 customers</strong></p>
+    </div>
+  </header>
+
+  <main>
+    <h1>Executive Management Report</h1>
+    <p class="summary-para">Loading overall portfolio analytics summary...</p>
+
+    <h2>Key Performance Indicators</h2>
+    <div class="kpis-grid">
+      <div class="kpi-card">
+        <div class="kpi-label">Total Portfolio Customers</div>
+        <div class="kpi-value" id="kpi-total">10,000</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Active Digital Members</div>
+        <div class="kpi-value" id="kpi-active">5,151</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Baseline Churn Rate</div>
+        <div class="kpi-value" id="kpi-churn">20.37%</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Average Account Balance</div>
+        <div class="kpi-value" id="kpi-balance">$76,485.89</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Average Estimated Salary</div>
+        <div class="kpi-value" id="kpi-salary">$100,090.24</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Average Credit Rating</div>
+        <div class="kpi-value" id="kpi-credit">650.5</div>
+      </div>
+    </div>
+
+    <h2>Executive Summary & Portfolio Health</h2>
+    <p class="health-para">Loading customer activity splits...</p>
+    <p class="churn-para">Loading regional churn overview...</p>
+
+    <h2>Strategic Recommendations</h2>
+    <div class="recs-list">
+      <!-- Injected recommendations -->
+    </div>
+
+    <h2>Priority Action Registers</h2>
+    <table class="actions-table">
+      <thead>
+        <tr>
+          <th>Rank</th>
+          <th>Action Item Description</th>
+          <th>Business Impact</th>
+          <th>Urgency Level</th>
+          <th>Segment Size</th>
+        </tr>
+      </thead>
+      <tbody class="actions-tbody">
+        <!-- Injected priority actions -->
+      </tbody>
+    </table>
+  </main>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', async () => {
+      // Set date
+      document.querySelector('.report-date').textContent = new Date().toLocaleDateString('en-US', {
+        year: 'numeric',
+        month: 'long',
+        day: 'numeric'
+      });
+
+      // Load live calculations
+      try {
+        const kpis = await window.BankLensJsonService.load(window.BankLensConfig.JSON_PATHS.KPIS);
+        const summary = await window.BankLensJsonService.load(window.resolveJSONPath('executive_summary.json'));
+        const recs = await window.BankLensJsonService.load(window.resolveJSONPath('recommendations.json'));
+        const actions = await window.BankLensJsonService.load(window.resolveJSONPath('priority_actions.json'));
+
+        // Bind KPIs
+        document.getElementById('kpi-total').textContent = kpis.totalCustomers.value.toLocaleString();
+        document.getElementById('kpi-active').textContent = kpis.activeCustomers.value.toLocaleString();
+        document.getElementById('kpi-churn').textContent = kpis.churnRate.value.toFixed(2) + '%';
+        document.getElementById('kpi-balance').textContent = '$' + kpis.avgBalance.value.toLocaleString('en-US', { minimumFractionDigits: 2 });
+        document.getElementById('kpi-salary').textContent = '$' + kpis.avgSalary.value.toLocaleString('en-US', { minimumFractionDigits: 2 });
+        document.getElementById('kpi-credit').textContent = kpis.avgCreditScore.value.toFixed(1);
+
+        // Bind Text Summary
+        document.querySelector('.summary-para').textContent = summary.overall_summary;
+        document.querySelector('.health-para').textContent = summary.customer_health;
+        document.querySelector('.churn-para').textContent = summary.churn_overview;
+
+        // Bind Recommendations
+        let recHTML = '';
+        recs.forEach(r => {
+          recHTML += `
+            <div class="rec-item">
+              <div class="rec-title-row">
+                <span class="rec-title">${r.title}</span>
+                <span class="priority-badge ${r.priority}">${r.priority} Priority</span>
+              </div>
+              <p style="margin-bottom: 8px; font-weight: 500; font-size: 13px; color: var(--primary);">Target Segment: ${r.affected_segment} &bull; Expected Impact: ${r.expected_impact}</p>
+              <p style="margin-bottom: 5px;">${r.description}</p>
+              <ul style="padding-left: 20px; font-size: 12px; color: var(--secondary);">
+                ${r.why.map(item => `<li>${item}</li>`).join('')}
+              </ul>
+            </div>
+          `;
+        });
+        document.querySelector('.recs-list').innerHTML = recHTML;
+
+        // Bind Actions Table
+        let actHTML = '';
+        actions.forEach(a => {
+          actHTML += `
+            <tr>
+              <td style="font-weight: 700;">${a.rank}</td>
+              <td><strong>${a.action}</strong><br><span style="font-size: 11px; color: var(--secondary);">${a.reason}</span></td>
+              <td>${a.business_impact}</td>
+              <td>${a.urgency}</td>
+              <td>${a.affected_customers.toLocaleString()}</td>
+            </tr>
+          `;
+        });
+        document.querySelector('.actions-tbody').innerHTML = actHTML;
+
+      } catch (err) {
+        console.error("Failed to generate PDF business report:", err);
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About BankLens - Platform Overview</title>
+  
+  <!-- Google Fonts - Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- CSS Assets -->
+  <link rel="stylesheet" href="../assets/css/variables.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/animations.css">
+  <link rel="stylesheet" href="../assets/css/pages.css">
+  <link rel="stylesheet" href="../assets/css/responsive.css">
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <div class="app-container">
+    <div class="sidebar-overlay"></div>
+
+    <!-- START COMPONENT: sidebar.html -->
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <div class="sidebar-logo">B</div>
+        <span class="sidebar-brand-name">BankLens</span>
+      </div>
+
+      <div class="sidebar-menu-wrapper">
+        <h4 class="sidebar-menu-label">Analytics Hub</h4>
+        <ul class="sidebar-menu-list">
+          <li class="sidebar-menu-item">
+            <a href="dashboard.html" class="sidebar-menu-link">
+              <i data-lucide="layout-dashboard"></i>
+              <span>Dashboard</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="customer-analytics.html" class="sidebar-menu-link">
+              <i data-lucide="users"></i>
+              <span>Customer Analytics</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="churn-analysis.html" class="sidebar-menu-link">
+              <i data-lucide="user-x"></i>
+              <span>Churn Analysis</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="sql-analytics.html" class="sidebar-menu-link">
+              <i data-lucide="terminal"></i>
+              <span>SQL Analytics</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="business-insights.html" class="sidebar-menu-link">
+              <i data-lucide="lightbulb"></i>
+              <span>Business Insights</span>
+            </a>
+          </li>
+        </ul>
+
+        <h4 class="sidebar-menu-label" style="margin-top: var(--spacing-lg)">Platform</h4>
+        <ul class="sidebar-menu-list">
+          <li class="sidebar-menu-item">
+            <a href="system-control.html" class="sidebar-menu-link">
+              <i data-lucide="sliders"></i>
+              <span>Control Center</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item active">
+            <a href="about.html" class="sidebar-menu-link">
+              <i data-lucide="info"></i>
+              <span>About</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="sidebar-footer">
+        <a href="settings.html" class="sidebar-menu-link" style="padding: var(--spacing-sm) var(--spacing-md); border-radius: var(--radius-md);">
+          <i data-lucide="settings"></i>
+          <span>Settings</span>
+        </a>
+        
+        <button class="theme-toggle-btn">
+          <div class="flex align-center gap-sm">
+            <i data-lucide="moon" class="theme-toggle-icon"></i>
+            <span class="theme-toggle-label">Dark Mode</span>
+          </div>
+          <span class="text-xs color-muted">Ctrl + /</span>
+        </button>
+      </div>
+    </aside>
+    <!-- END COMPONENT: sidebar.html -->
+
+    <div class="main-wrapper">
+      
+      <!-- START COMPONENT: navbar.html -->
+      <header class="navbar">
+        <div class="navbar-left">
+          <button class="menu-toggle-btn">
+            <i data-lucide="menu"></i>
+          </button>
+          
+          <div class="navbar-search">
+            <i data-lucide="search"></i>
+            <input type="text" placeholder="Search analytics or queries..." class="navbar-search-input">
+          </div>
+        </div>
+
+        <div class="navbar-right">
+          <span class="navbar-date"></span>
+          
+          <div class="navbar-actions">
+            <div class="dropdown">
+              <button class="navbar-action-btn dropdown-trigger">
+                <i data-lucide="bell"></i>
+                <span class="badge-dot"></span>
+              </button>
+              <div class="dropdown-menu">
+                <h5 class="p-4" style="border-bottom: 1px solid var(--border-color); font-size: 0.825rem;">Notifications</h5>
+                <a href="#" class="dropdown-item">
+                  <i data-lucide="alert-triangle" class="color-danger" style="font-size: 0.8rem;"></i>
+                  <div class="flex flex-col">
+                    <span class="text-xs text-bold">German Churn Warning</span>
+                    <span class="text-xs color-muted">32.4% rate flagged</span>
+                  </div>
+                </a>
+                <a href="#" class="dropdown-item">
+                  <i data-lucide="users" class="color-success" style="font-size: 0.8rem;"></i>
+                  <div class="flex flex-col">
+                    <span class="text-xs text-bold">German Customers Synced</span>
+                    <span class="text-xs color-muted">10,000 database items active</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+            
+            <div class="dropdown">
+              <div class="navbar-profile dropdown-trigger">
+                <div class="navbar-avatar">JD</div>
+                <span class="navbar-user-name">John Doe</span>
+                <i data-lucide="chevron-down" style="font-size: 0.8rem; color: var(--text-muted);"></i>
+              </div>
+              <div class="dropdown-menu">
+                <a href="profile.html" class="dropdown-item">
+                  <i data-lucide="user" style="font-size: 0.875rem;"></i>
+                  <span>My Profile</span>
+                </a>
+                <a href="settings.html" class="dropdown-item">
+                  <i data-lucide="settings" style="font-size: 0.875rem;"></i>
+                  <span>Account Settings</span>
+                </a>
+                <a href="#" class="dropdown-item" style="border-top: 1px solid var(--border-color); color: var(--danger);">
+                  <i data-lucide="log-out" style="font-size: 0.875rem;"></i>
+                  <span>Log Out</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+      <!-- END COMPONENT: navbar.html -->
+
+      <main class="content-area">
+        
+        <!-- About Hero Banner -->
+        <section class="about-hero">
+          <h1 class="about-hero-title">About BankLens</h1>
+          <p class="about-hero-desc color-secondary">A modern, premium banking intelligence platform designed to unlock value from customer demographic and transaction streams.</p>
+        </section>
+
+        <!-- SKELETON PLACEHOLDER -->
+        <div class="skeleton-wrapper">
+          <div class="card p-6"><div class="skeleton skeleton-title"></div><div class="skeleton skeleton-text"></div></div>
+        </div>
+
+        <!-- REAL DATA -->
+        <div class="content-loaded-wrapper hidden">
+          
+          <div class="grid grid-cols-2 gap-lg">
+            
+            <!-- Left Info column -->
+            <div class="flex flex-col gap-lg">
+              <!-- Overview -->
+              <div class="card">
+                <h3 class="mb-4">Project Overview</h3>
+                <p class="text-sm mb-4">BankLens provides a state-of-the-art analytical lens into bank user segments, highlighting attrition trends and outlining strategic retention plays. By consolidating complex databases into executive summaries, it bridges the gap between raw ledger databases and decision makers.</p>
+                <p class="text-sm">This phase establishes the foundational UI/UX layer. It has been built with clean, reusable components and vanilla layouts, completely prepared for seamless Flask and SQLite backend integration in later phases.</p>
+              </div>
+
+              <!-- Tech stack -->
+              <div class="card">
+                <h3 class="mb-4">Technology Stack</h3>
+                <div class="flex flex-col gap-sm text-sm">
+                  <div class="flex justify-between" style="border-bottom: 1px solid var(--border-color); padding-bottom: var(--spacing-xs)">
+                    <span class="text-bold">Layout Markup</span>
+                    <span class="color-primary">HTML5 Semantic DOM</span>
+                  </div>
+                  <div class="flex justify-between" style="border-bottom: 1px solid var(--border-color); padding-bottom: var(--spacing-xs)">
+                    <span class="text-bold">Design Styling</span>
+                    <span class="color-primary">CSS3 Flexbox/Grid Variables</span>
+                  </div>
+                  <div class="flex justify-between" style="border-bottom: 1px solid var(--border-color); padding-bottom: var(--spacing-xs)">
+                    <span class="text-bold">Animations & Logic</span>
+                    <span class="color-primary">Vanilla Javascript (ES6)</span>
+                  </div>
+                  <div class="flex justify-between" style="border-bottom: 1px solid var(--border-color); padding-bottom: var(--spacing-xs)">
+                    <span class="text-bold">Data Visualizations</span>
+                    <span class="color-primary">Chart.js Library</span>
+                  </div>
+                  <div class="flex justify-between">
+                    <span class="text-bold">System Icons</span>
+                    <span class="color-primary">Lucide SVG Vectors</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Info column -->
+            <div class="flex flex-col gap-lg">
+              <!-- Features -->
+              <div class="card">
+                <h3 class="mb-4">Key Visual Modules</h3>
+                <ul class="flex flex-col gap-md text-sm" style="list-style-type: disc; padding-left: var(--spacing-lg);">
+                  <li><strong>KPI Counters</strong>: Numerical counters that animate upwards on page load using quadratic easing transitions.</li>
+                  <li><strong>Interactive Chart Boards</strong>: Real-time visual metrics showing demographic and activity trends powered by Chart.js.</li>
+                  <li><strong>SQL Explorer Terminal</strong>: Interactive code sandbox for pre-configured query exploration and simulated result generation.</li>
+                  <li><strong>Risk Dossier Modals</strong>: Table rows trigger overlays displaying granular client metrics and risk classifications.</li>
+                  <li><strong>Dark-theme Caching</strong>: Local storage-synchronized theme controller supporting fluid night mode displays.</li>
+                </ul>
+              </div>
+
+              <!-- Dataset Overview -->
+              <div class="card">
+                <h3 class="mb-4">Dataset Overview</h3>
+                <p class="text-sm mb-4">The visualizations and mock grids represent customer files of 10,000 active bank users containing details like:</p>
+                <div class="flex flex-wrap gap-xs">
+                  <span class="badge badge-info">Credit Score</span>
+                  <span class="badge badge-info">Geography</span>
+                  <span class="badge badge-info">Gender</span>
+                  <span class="badge badge-info">Age</span>
+                  <span class="badge badge-info">Balance</span>
+                  <span class="badge badge-info">Product Count</span>
+                  <span class="badge badge-info">IsActiveMember</span>
+                  <span class="badge badge-info">Estimated Salary</span>
+                  <span class="badge badge-danger">Exited (Churn)</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Architecture illustration (CSS Block diagram) -->
+          <section class="architecture-diagram reveal-on-scroll">
+            <div>
+              <h3 class="mb-2">System Platform Architecture</h3>
+              <p class="text-sm color-secondary">A modular tier layout indicating currently completed blocks and upcoming backend plugins.</p>
+            </div>
+            
+            <div class="flex flex-col gap-lg mt-4">
+              <!-- Tier 1: UI Layer -->
+              <div class="arch-row">
+                <div class="arch-node active-layer">
+                  <h4>Client Presentation (UI/UX)</h4>
+                  <p class="text-xs mt-1">HTML5 / CSS3 Layout / Lucide Icons</p>
+                </div>
+                <div class="arch-arrow"><i data-lucide="arrow-right-left"></i></div>
+                <div class="arch-node active-layer">
+                  <h4>Visualization Engine</h4>
+                  <p class="text-xs mt-1">Chart.js / Gradient Canvases</p>
+                </div>
+                <div class="arch-arrow"><i data-lucide="arrow-right-left"></i></div>
+                <div class="arch-node active-layer">
+                  <h4>Interaction Logic</h4>
+                  <p class="text-xs mt-1">Vanilla ES6 App & Component scripts</p>
+                </div>
+              </div>
+
+              <!-- Down arrows -->
+              <div class="flex justify-center color-muted" style="margin: -10px 0;"><i data-lucide="arrow-down"></i></div>
+
+              <!-- Tier 2: Mock Orchestrator / Future API -->
+              <div class="arch-row">
+                <div class="arch-node active-layer" style="margin: 0 auto; max-width: 500px; width: 100%;">
+                  <h4>Dynamic Orchestration Layer (Mock Repository)</h4>
+                  <p class="text-xs mt-1">mock-data.js / app.js Render Triggers &bull; <span class="text-bold">Ready for API Fetch</span></p>
+                </div>
+              </div>
+
+              <!-- Down arrows -->
+              <div class="flex justify-center color-muted" style="margin: -10px 0;"><i data-lucide="arrow-down"></i></div>
+
+              <!-- Tier 3: Completed Backend Engines -->
+              <div class="arch-row">
+                <div class="arch-node active-layer">
+                  <h4>Python Analytics & BI Engine</h4>
+                  <p class="text-xs mt-1">Statistical Outliers, Segmentations & Churn Recommendations</p>
+                </div>
+                <div class="arch-arrow"><i data-lucide="arrow-right-left"></i></div>
+                <div class="arch-node active-layer">
+                  <h4>Relational Database Engine</h4>
+                  <p class="text-xs mt-1">SQLite3 Database, schema tables & initializers</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- START COMPONENT: footer.html -->
+          <footer class="footer" style="padding: var(--spacing-xl) 0; margin-top: var(--spacing-xxl); border-top: 1px solid var(--border-color); display: flex; align-items: center; justify-content: space-between; font-size: 0.825rem; color: var(--text-muted);">
+            <div>
+              <span>&copy; 2026 BankLens Platform. All rights reserved.</span>
+            </div>
+            <div class="flex gap-md">
+              <span>Platform Core (v1.0.0)</span>
+              <span>&bull;</span>
+              <span class="color-primary" style="font-weight: 500;">Ready for API Backend Integration</span>
+            </div>
+          </footer>
+          <!-- END COMPONENT: footer.html -->
+
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Application scripts -->
+  <script src="../assets/js/mock-data.js"></script>
+  <script src="../assets/js/services/config.js"></script>
+  <script src="../assets/js/utils/helpers.js"></script>
+  <script src="../assets/js/services/cacheService.js"></script>
+  <script src="../assets/js/services/jsonService.js"></script>
+  <script src="../assets/js/services/dataService.js"></script>
+  <script src="../assets/js/renderers/kpiRenderer.js"></script>
+  <script src="../assets/js/renderers/chartRenderer.js"></script>
+  <script src="../assets/js/renderers/tableRenderer.js"></script>
+  <script src="../assets/js/renderers/insightRenderer.js"></script>
+  <script src="../assets/js/navigation.js"></script>
+  <script src="../assets/js/animations.js"></script>
+  <script src="../assets/js/components.js"></script>
+  <script src="../assets/js/app.js"></script>
+  <script src="../assets/js/services/systemControl.js"></script>
+</body>
+</html>

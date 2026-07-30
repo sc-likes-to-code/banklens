@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings - BankLens</title>
+  
+  <!-- Font Styles -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind/CSS Layout variables stylesheets -->
+  <link rel="stylesheet" href="../assets/css/variables.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/animations.css">
+  <link rel="stylesheet" href="../assets/css/pages.css">
+  <link rel="stylesheet" href="../assets/css/responsive.css">
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  
+  <div class="app-container">
+    <div class="sidebar-overlay"></div>
+    
+    <!-- START COMPONENT: sidebar.html -->
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <div class="sidebar-logo">B</div>
+        <span class="sidebar-brand-name">BankLens</span>
+      </div>
+      
+      <div class="sidebar-menu-wrapper">
+        <h4 class="sidebar-menu-label">Analytics Hub</h4>
+        <ul class="sidebar-menu-list">
+          <li class="sidebar-menu-item">
+            <a href="dashboard.html" class="sidebar-menu-link">
+              <i data-lucide="layout-dashboard"></i>
+              <span>Dashboard</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="customer-analytics.html" class="sidebar-menu-link">
+              <i data-lucide="users"></i>
+              <span>Customer Analytics</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="churn-analysis.html" class="sidebar-menu-link">
+              <i data-lucide="user-x"></i>
+              <span>Churn Analysis</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="sql-analytics.html" class="sidebar-menu-link">
+              <i data-lucide="terminal"></i>
+              <span>SQL Analytics</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="business-insights.html" class="sidebar-menu-link">
+              <i data-lucide="lightbulb"></i>
+              <span>Business Insights</span>
+            </a>
+          </li>
+        </ul>
+
+        <h4 class="sidebar-menu-label" style="margin-top: var(--spacing-lg)">Platform</h4>
+        <ul class="sidebar-menu-list">
+          <li class="sidebar-menu-item">
+            <a href="system-control.html" class="sidebar-menu-link">
+              <i data-lucide="sliders"></i>
+              <span>Control Center</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="about.html" class="sidebar-menu-link">
+              <i data-lucide="info"></i>
+              <span>About</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="sidebar-footer">
+        <a href="settings.html" class="sidebar-menu-link active" style="padding: var(--spacing-sm) var(--spacing-md); border-radius: var(--radius-md);">
+          <i data-lucide="settings"></i>
+          <span>Settings</span>
+        </a>
+        
+        <button class="theme-toggle-btn">
+          <div class="flex align-center gap-sm">
+            <i data-lucide="moon" class="theme-toggle-icon"></i>
+            <span class="theme-toggle-label">Dark Mode</span>
+          </div>
+          <span class="text-xs color-muted">Ctrl + /</span>
+        </button>
+      </div>
+    </aside>
+    <!-- END COMPONENT: sidebar.html -->
+
+    <div class="main-wrapper">
+      
+      <!-- START COMPONENT: navbar.html -->
+      <header class="navbar">
+        <div class="navbar-left">
+          <button class="menu-toggle-btn">
+            <i data-lucide="menu"></i>
+          </button>
+          
+          <div class="navbar-search">
+            <i data-lucide="search"></i>
+            <input type="text" placeholder="Search analytics or queries..." class="navbar-search-input">
+          </div>
+        </div>
+
+        <div class="navbar-right">
+          <span class="navbar-date"></span>
+          
+          <div class="navbar-actions">
+            <div class="dropdown">
+              <button class="navbar-action-btn dropdown-trigger">
+                <i data-lucide="bell"></i>
+                <span class="badge-dot"></span>
+              </button>
+              <div class="dropdown-menu">
+                <h5 class="p-4" style="border-bottom: 1px solid var(--border-color); font-size: 0.825rem;">Notifications</h5>
+                <a href="#" class="dropdown-item">
+                  <i data-lucide="alert-triangle" class="color-danger" style="font-size: 0.8rem;"></i>
+                  <div class="flex flex-col">
+                    <span class="text-xs text-bold">German Churn Warning</span>
+                    <span class="text-xs color-muted">32.4% rate flagged</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+            
+            <div class="dropdown">
+              <div class="navbar-profile dropdown-trigger">
+                <div class="navbar-avatar">JD</div>
+                <span class="navbar-user-name">John Doe</span>
+                <i data-lucide="chevron-down" style="font-size: 0.8rem; color: var(--text-muted);"></i>
+              </div>
+              <div class="dropdown-menu">
+                <a href="profile.html" class="dropdown-item"><i data-lucide="user"></i><span>My Profile</span></a>
+                <a href="settings.html" class="dropdown-item active"><i data-lucide="settings"></i><span>Account Settings</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+      <!-- END COMPONENT: navbar.html -->
+
+      <main class="content-area">
+        <section class="page-header">
+          <h1 class="page-title">Account Settings</h1>
+          <p class="page-subtitle">Personalize your dashboard preferences, toggle layout parameters, and purge visual cache registers.</p>
+        </section>
+
+        <!-- Settings Cards Layout -->
+        <div class="grid grid-cols-3 gap-lg">
+          
+          <!-- Preferences Column -->
+          <div class="flex flex-col gap-lg" style="grid-column: span 2;">
+            
+            <!-- Interface Styling Card -->
+            <div class="card">
+              <h3 class="card-title mb-4">Interface Preferences</h3>
+              
+              <div class="flex flex-col gap-md">
+                
+                <!-- Density mode selection -->
+                <div class="flex justify-between align-center py-2" style="border-bottom: 1px solid var(--border-color)">
+                  <div>
+                    <h4 class="text-bold text-sm">Compact Mode Layout</h4>
+                    <p class="text-xs color-muted">Compress margins and card heights to present higher density customer tables.</p>
+                  </div>
+                  <input type="checkbox" id="pref-compact-mode" style="width: 20px; height: 20px; cursor: pointer;">
+                </div>
+
+                <!-- Animations toggler selection -->
+                <div class="flex justify-between align-center py-2" style="border-bottom: 1px solid var(--border-color)">
+                  <div>
+                    <h4 class="text-bold text-sm">Enable Visual Counter Transitions</h4>
+                    <p class="text-xs color-muted">Activate smooth counter ease-outs, log roll-ups, and charts skeleton fades.</p>
+                  </div>
+                  <input type="checkbox" id="pref-animations" checked style="width: 20px; height: 20px; cursor: pointer;">
+                </div>
+
+                <!-- Landing page selection -->
+                <div class="flex justify-between align-center py-2">
+                  <div>
+                    <h4 class="text-bold text-sm">Default Home Landing View</h4>
+                    <p class="text-xs color-muted">Choose your preferred default target dashboard on startup redirection.</p>
+                  </div>
+                  <select class="filter-dropdown-select" id="pref-landing-page" style="width: 180px;">
+                    <option value="dashboard.html">Executive Dashboard</option>
+                    <option value="customer-analytics.html">Customer Analytics</option>
+                    <option value="churn-analysis.html">Churn Analysis</option>
+                    <option value="system-control.html">Control Center</option>
+                  </select>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- In-Memory caching and reset settings -->
+            <div class="card">
+              <h3 class="card-title mb-4">System Cache Controls</h3>
+              <p class="text-xs color-muted mb-4">Purge temporarily cached HTTP assets, reload fresh JSON structures, and reset parameters to system defaults.</p>
+              
+              <div class="grid grid-cols-2 gap-md text-xs">
+                <div class="p-4 bg-tertiary" style="border-radius: var(--radius-md)">
+                  <h4 class="text-bold mb-2 flex align-center gap-xs"><i data-lucide="database" style="width: 14px"></i> Clear In-Memory Cache</h4>
+                  <p class="color-muted mb-3">Invalidate cached responses. Forces fresh requests to files on the next redirect.</p>
+                  <button class="btn btn-secondary btn-sm" id="btn-clear-cache">Purge Cache Registers</button>
+                </div>
+                <div class="p-4 bg-tertiary" style="border-radius: var(--radius-md)">
+                  <h4 class="text-bold mb-2 flex align-center gap-xs"><i data-lucide="rotate-ccw" style="width: 14px"></i> Factory Reset Settings</h4>
+                  <p class="color-muted mb-3">Erase all custom layout preferences, default targets, and themes in LocalStorage.</p>
+                  <button class="btn btn-danger btn-sm" id="pref-reset-btn">Reset All Settings</button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Theme Options Sidebar Column -->
+          <div class="flex flex-col gap-lg">
+            
+            <!-- Visual Theme Selection -->
+            <div class="card">
+              <h3 class="card-title mb-4">Visual Color Theme</h3>
+              <p class="text-xs color-muted mb-4">Select your baseline application skin. Automatically syncs across page headers.</p>
+              
+              <div class="flex flex-col gap-sm">
+                <!-- Dark Mode Option -->
+                <div class="p-3 bg-tertiary hover-lift cursor-pointer theme-select-box" id="theme-dark-box" style="border: 2px solid var(--border-color); border-radius: var(--radius-md);">
+                  <div class="flex align-center gap-sm">
+                    <div class="navbar-avatar" style="background: var(--primary); font-size: 0.75rem; width: 24px; height: 24px;"><i data-lucide="moon" style="width: 12px; color: white;"></i></div>
+                    <div>
+                      <h4 class="text-bold text-xs" style="margin-bottom: 2px;">Slate Obsidian Dark</h4>
+                      <p class="color-muted" style="font-size: 10px;">Premium dark canvas mode (Recommended)</p>
+                    </div>
+                  </div>
+                </div>
+                
+                <!-- Light Mode Option -->
+                <div class="p-3 bg-tertiary hover-lift cursor-pointer theme-select-box" id="theme-light-box" style="border: 2px solid transparent; border-radius: var(--radius-md);">
+                  <div class="flex align-center gap-sm">
+                    <div class="navbar-avatar" style="background: #2563eb; font-size: 0.75rem; width: 24px; height: 24px;"><i data-lucide="sun" style="width: 12px; color: white;"></i></div>
+                    <div>
+                      <h4 class="text-bold text-xs" style="margin-bottom: 2px;">Polar Ice Light</h4>
+                      <p class="color-muted" style="font-size: 10px;">High contrast daytime light canvas</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Settings Summary -->
+            <div class="card">
+              <h3 class="card-title mb-3">Preferences Summary</h3>
+              <p class="text-xs color-muted">Your custom parameters are compiled and saved locally. They are automatically applied on bootstrap.</p>
+              <div class="mt-4 pt-3 text-xs color-muted" style="border-top: 1px solid var(--border-color)">
+                <div class="flex justify-between mb-2"><span>Status</span><span class="color-primary text-bold">Preferences Synced</span></div>
+                <div class="flex justify-between"><span>Host OS</span><span>Windows Dev</span></div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- FOOTER Component -->
+        <footer class="footer" style="padding: var(--spacing-xl) 0; margin-top: var(--spacing-xxl); border-top: 1px solid var(--border-color); display: flex; align-items: center; justify-content: space-between; font-size: 0.825rem; color: var(--text-muted);">
+          <div>
+            <span>&copy; 2026 BankLens Platform. All rights reserved.</span>
+          </div>
+          <div class="flex gap-md">
+            <span>Platform Settings Engine</span>
+            <span>&bull;</span>
+            <span class="color-primary" style="font-weight: 500;">Synced Locally</span>
+          </div>
+        </footer>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- Application scripts -->
+  <script src="../assets/js/mock-data.js"></script>
+  <script src="../assets/js/services/config.js"></script>
+  <script src="../assets/js/utils/helpers.js"></script>
+  <script src="../assets/js/services/cacheService.js"></script>
+  <script src="../assets/js/services/jsonService.js"></script>
+  <script src="../assets/js/services/dataService.js"></script>
+  <script src="../assets/js/renderers/kpiRenderer.js"></script>
+  <script src="../assets/js/renderers/chartRenderer.js"></script>
+  <script src="../assets/js/renderers/tableRenderer.js"></script>
+  <script src="../assets/js/renderers/insightRenderer.js"></script>
+  
+  <script src="../assets/js/navigation.js"></script>
+  <script src="../assets/js/animations.js"></script>
+  <script src="../assets/js/components.js"></script>
+  <script src="../assets/js/app.js"></script>
+  
+  <!-- Search/Control Center Scripts -->
+  <script src="../assets/js/services/systemControl.js"></script>
+
+  <!-- Script bindings specific to settings page options -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const compactChk = document.getElementById('pref-compact-mode');
+      const animsChk = document.getElementById('pref-animations');
+      const landingSel = document.getElementById('pref-landing-page');
+      
+      const themeDark = document.getElementById('theme-dark-box');
+      const themeLight = document.getElementById('theme-light-box');
+      
+      const keys = window.BankLensSystemControl.KEYS;
+
+      // 1. Initial State loads from SystemControl settings
+      compactChk.checked = localStorage.getItem(keys.COMPACT_MODE) === 'true';
+      animsChk.checked = localStorage.getItem(keys.ANIMATIONS) !== 'false';
+      
+      const defaultPage = localStorage.getItem(keys.DEFAULT_PAGE) || 'dashboard.html';
+      landingSel.value = defaultPage;
+
+      // Highlight active theme box
+      const isDark = document.body.classList.contains('dark-theme') || !document.body.classList.contains('light-theme');
+      updateThemeCardHighlight(isDark);
+
+      // 2. Event Listeners
+      compactChk.addEventListener('change', (e) => {
+        window.BankLensSystemControl.toggleCompactMode(e.target.checked);
+      });
+
+      animsChk.addEventListener('change', (e) => {
+        window.BankLensSystemControl.toggleAnimations(e.target.checked);
+      });
+
+      landingSel.addEventListener('change', (e) => {
+        localStorage.setItem(keys.DEFAULT_PAGE, e.target.value);
+      });
+
+      themeDark.addEventListener('click', () => {
+        document.body.classList.remove('light-theme');
+        document.body.classList.add('dark-theme');
+        localStorage.setItem(keys.THEME, 'dark');
+        updateThemeCardHighlight(true);
+        // Dispatch event for theme toggle
+        const toggleBtn = document.querySelector('.theme-toggle-btn');
+        if (toggleBtn) {
+          const label = toggleBtn.querySelector('.theme-toggle-label');
+          if (label && label.textContent.includes('Light')) {
+            toggleBtn.click();
+          }
+        }
+      });
+
+      themeLight.addEventListener('click', () => {
+        document.body.classList.remove('dark-theme');
+        document.body.classList.add('light-theme');
+        localStorage.setItem(keys.THEME, 'light');
+        updateThemeCardHighlight(false);
+        // Dispatch event for theme toggle
+        const toggleBtn = document.querySelector('.theme-toggle-btn');
+        if (toggleBtn) {
+          const label = toggleBtn.querySelector('.theme-toggle-label');
+          if (label && label.textContent.includes('Dark')) {
+            toggleBtn.click();
+          }
+        }
+      });
+
+      document.getElementById('btn-clear-cache').addEventListener('click', () => {
+        if (window.BankLensCacheService) {
+          window.BankLensCacheService.clear();
+          alert('Caches cleared successfully!');
+        }
+      });
+
+      document.getElementById('pref-reset-btn').addEventListener('click', () => {
+        window.BankLensSystemControl.resetPreferences();
+      });
+
+      function updateThemeCardHighlight(isDarkActive) {
+        if (isDarkActive) {
+          themeDark.style.borderColor = 'var(--primary)';
+          themeLight.style.borderColor = 'transparent';
+        } else {
+          themeDark.style.borderColor = 'transparent';
+          themeLight.style.borderColor = '#2563eb';
+        }
+      }
+    });
+  </script>
+</body>
+</html>

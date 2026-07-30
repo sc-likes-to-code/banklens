@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BankLens - Premium Banking Analytics Platform</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="BankLens is an enterprise-grade analytics dashboard that translates complex customer datasets into actionable business insights.">
+  <meta name="author" content="BankLens Dev Team">
+  
+  <!-- Google Fonts - Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- CSS Design System -->
+  <link rel="stylesheet" href="assets/css/variables.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- Landing Splash Container -->
+  <div class="landing-container">
+    <div class="landing-content">
+      <!-- Premium Logo Icon -->
+      <div class="landing-logo">B</div>
+      
+      <h1 class="landing-title">BankLens</h1>
+      <p class="landing-subtitle">An enterprise-grade banking analytics dashboard translating complex customer datasets into actionable metrics and churn mitigations.</p>
+      
+      <!-- Feature highlights -->
+      <div class="landing-features">
+        <!-- Dashboard Card -->
+        <div class="landing-feat-card hover-lift">
+          <div class="landing-feat-icon"><i data-lucide="layout-dashboard"></i></div>
+          <h4 class="landing-feat-title">Executive Dashboard</h4>
+          <p class="landing-feat-desc">Visual summaries, active counters, and timeline logs representing core indicators.</p>
+        </div>
+        
+        <!-- Churn Card -->
+        <div class="landing-feat-card hover-lift">
+          <div class="landing-feat-icon"><i data-lucide="user-x"></i></div>
+          <h4 class="landing-feat-title">Churn Analysis</h4>
+          <p class="landing-feat-desc">Targeted demographic breakdowns, age profiles, and balance thresholds.</p>
+        </div>
+        
+        <!-- SQL Card -->
+        <div class="landing-feat-card hover-lift">
+          <div class="landing-feat-icon"><i data-lucide="terminal"></i></div>
+          <h4 class="landing-feat-title">SQL Explorer</h4>
+          <p class="landing-feat-desc">Pre-defined queries, execute consoles, and simulated datasets tables.</p>
+        </div>
+      </div>
+      
+      <!-- CTA Action Button -->
+      <a href="pages/dashboard.html" class="btn btn-primary btn-lg" id="btn-enter-dashboard">
+        <span>Enter Dashboard</span>
+        <i data-lucide="arrow-right"></i>
+      </a>
+    </div>
+  </div>
+
+  <script>
+    // Initialize Lucide Icons on Splash page load
+    lucide.createIcons();
+  </script>
+</body>
+</html>
